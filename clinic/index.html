@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>佳琼镇乡村医疗服务站 · 数字建筑档案</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#192d36;--sub:#66767a;--rust:#af472c;--paper:#faf9f5;--line:#dcded9;--light:#f1f3ef;--shade:#e3e6e2;--red:#b4482b}
+body{color:var(--ink);background:var(--paper);margin:0;font:15px/1.58 "Microsoft YaHei","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}button,select,input{font:inherit;color:inherit}button,select{cursor:pointer}button{padding:0;border:0;background:none;display:inline-flex;justify-content:center;align-items:center;gap:8px;transition:background .18s,color .18s,border .18s}button:hover{color:var(--rust)}button:disabled{opacity:.36;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c9835d;outline-offset:2px}h1,h2,h3,p{margin:0}svg{width:20px;height:20px;flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 3.4vw;background:#fffefa;gap:18px;border-bottom:1px solid #d9dedb;position:relative;z-index:5}.brand{font-weight:700;letter-spacing:.035em;font-size:18px;white-space:nowrap;gap:13px}.brand svg{width:51px;height:42px;color:var(--rust);stroke-width:2.6;stroke-linejoin:miter;stroke-linecap:square}nav{display:flex;height:100%;gap:clamp(16px,2.6vw,46px)}nav button{font-weight:500;font-size:15px;position:relative;white-space:nowrap}nav button.active{font-weight:700;color:var(--rust)}nav button.active:after{content:"";height:3px;background:var(--rust);position:absolute;bottom:0;left:0;right:0}.tools,.row,.ctrl,.toolbuttons{display:flex;align-items:center;gap:10px}.ico{width:38px;height:38px;border-radius:6px;flex:none}.ico:hover,.chip:hover{background:#e9edea}.tools{gap:5px}.tools .ico+button{margin-left:5px}.tools i{height:19px;border-left:1px solid var(--line);margin:0 4px}main{height:calc(100dvh - 76px);min-height:590px}.overview{height:100%;display:flex;flex-direction:column}.hero,.stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 56% 47%,#fffefa 0%,#f4f4ee 57%,#e8ece7 100%)}.hero{flex:1;display:flex;align-items:center}.terrain{position:absolute;inset:0;width:100%;height:100%;opacity:.45;pointer-events:none}.intro{width:35%;padding-left:5.3%;position:relative;z-index:1;pointer-events:none}.intro button{pointer-events:auto}.location{display:flex;align-items:center;gap:8px;font-size:14px;letter-spacing:.08em;color:#7b492f;font-weight:500}.location svg{color:var(--rust);width:17px}.intro h1{font:700 clamp(40px,4.1vw,88px)/1.22 'Microsoft YaHei',sans-serif;letter-spacing:.015em;margin:21px 0 22px}.intro p{font-size:clamp(14px,1.09vw,18px);line-height:1.95;color:#58676b;max-width:27em}.intro .row{margin-top:30px;gap:18px}.primary{background:var(--rust);color:white;border-radius:5px;font-weight:600;padding:13px 22px;font-size:14px;gap:14px}.primary:hover{background:#91381f;color:white}.secondary{font-size:14px;font-weight:600;padding:12px 4px}.secondary svg{width:18px}.metrics{display:flex;gap:0;margin:clamp(26px,4vh,55px) 0 0}.metric{padding:0 clamp(15px,1.75vw,38px);border-left:1px solid #cdd2cd}.metric:first-child{padding-left:0;border:0}.metric strong{display:block;font:500 clamp(25px,2.1vw,40px)/1.1 Georgia,serif;letter-spacing:.015em;font-variant-numeric:lining-nums}.metric span{display:block;font-size:12px;letter-spacing:.06em;color:#657374;margin-top:7px;white-space:nowrap}.hero .stage{position:absolute;inset:0 1.4% 0 33.8%;background:transparent}.stage{flex:1;min-width:0;isolation:isolate}.stage canvas,.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;touch-action:none;cursor:grab;z-index:1;outline:none}.poster{pointer-events:none}.stage canvas:active{cursor:grabbing}.hero .stage canvas,.hero .poster{filter:drop-shadow(7px 18px 12px #37251530) drop-shadow(0 3px 2px #4d412e24)}.ctrl{z-index:3;position:absolute;right:24px;bottom:24px;background:#fffffbe8;gap:0;border:1px solid #d5dad5;border-radius:8px;box-shadow:0 4px 12px #48555c0b;padding:3px}.ctrl .ico{width:37px;height:35px}.ctrl .ico svg{width:18px}.ctrl .ico.on{background:#f4e5dc;color:var(--rust)}.hint{position:absolute;left:50%;transform:translateX(-50%);bottom:32px;z-index:2;pointer-events:none;color:#748180;font-size:12px;display:flex;gap:7px;align-items:center;white-space:nowrap}.hint svg{width:16px}.compass{position:absolute;top:26px;right:32px;z-index:2;pointer-events:none;width:55px;height:55px;border:1px solid #65797650;border-radius:50%;display:grid;place-items:center;color:#4c6265}.compass svg{width:51px;height:51px;stroke-width:1}.strip{display:flex;align-items:center;padding:20px 4.8%;gap:1.25vw;border-top:1px solid var(--line);background:#fffefa}.thumb{flex:1;flex-direction:column;align-items:stretch;gap:9px;min-width:0;text-align:left;position:relative}.thumb .pic{display:block;overflow:hidden;background:#edf0ed;border-radius:5px;height:clamp(84px,12vh,150px)}.thumb img,.gallery img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .32s}.thumb:hover img,.tile:hover img{transform:scale(1.055)}img.photo{object-fit:cover}.thumb b{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:500}.thumb svg{width:16px;height:16px;color:#89938d}.thumb:first-child .pic{background:#eaece7}.thumb:hover b svg{color:var(--rust)}
+.workspace{display:flex;height:100%;position:relative}.side{width:clamp(307px,25vw,420px);overflow:auto;padding:30px 24px;background:#fffefa;border-right:1px solid var(--line);z-index:2;flex:none}.side h2,.pagehead h2{font-size:26px;font-weight:700;letter-spacing:.03em}.sub,.note{color:var(--sub);font-size:13px}.note{line-height:1.8}.side h3{font-size:14px;margin:19px 0 10px}.side .sub{margin:4px 0 17px}.sideitem{display:flex;justify-content:flex-start;gap:12px;text-align:left;width:100%;padding:12px;border:1px solid transparent;border-radius:6px;font-size:14px;line-height:1.45}.sideitem:hover{background:#f5f4ef}.sideitem.on,.chip.on{background:#f7eae2;color:#a14125;font-weight:600;border-color:#ecd0bf}.sideitem small{font-size:12px;color:#70807e;margin-left:auto;font-weight:400}.sideitem em{font-style:normal;color:#87928e;font:13px Consolas,monospace}.sideitem.on em{color:#a14125}.modelviews{display:grid;grid-template-columns:1fr 1fr;gap:6px}.modelviews button{display:block;padding:5px;text-align:center;font-size:12px}.modelviews img{height:64px;max-width:100%;display:block;object-fit:contain;margin:auto}.toggle{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.chip,select,input{border:1px solid #d7dcd7;background:#fffefa;padding:8px 13px;border-radius:5px;outline:none;font-size:13px}.chip svg{width:16px}.stage .caption{position:absolute;left:26px;top:26px;z-index:2;max-width:min(520px,74%);font-size:14px;pointer-events:none}.caption strong{font-size:19px}.caption p{color:#526468;margin-top:6px}.badge{font:12px/1.5 Consolas,monospace;color:var(--rust);margin-right:9px}.step .stage canvas{top:11%;height:78%}.step .side{display:flex;flex-direction:column;overflow:hidden}.scroll{overflow:auto;min-height:0;scrollbar-width:thin}.step .scroll{flex:1}.step .sideitem{padding:11px 9px}.step .row{margin-bottom:13px}.step .primary{padding:9px 15px;flex:1}.step .row .ico{border:1px solid var(--line)}.foot{position:absolute;bottom:25px;left:26px;z-index:3;display:flex;align-items:center;gap:12px;color:#647572;font-size:13px}.swatch{display:inline-block;background:#c7502e;width:10px;height:10px;border-radius:2px;margin-right:6px}.bar{height:4px;border-radius:4px;background:#e8e8df;overflow:hidden;margin-bottom:14px}.bar i{height:100%;display:block;background:var(--rust);transition:width .2s}.selection{position:absolute;left:24px;bottom:78px;background:#fffefa;z-index:4;border-radius:8px;box-shadow:0 8px 30px #2528281c;padding:15px 40px 16px 17px;max-width:80%;font-size:14px}.selection .ico{position:absolute;right:0;top:0}.selection p{font-size:12px;color:var(--sub);margin:5px 0}.selection button:not(.ico){font-size:13px;color:var(--rust)}
+.page{height:100%;padding:30px 4.6%;overflow:auto}.pagehead,.split{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.pagehead{margin-bottom:22px}.pagehead p{margin-top:6px}.tablePage{display:flex;flex-direction:column}.filters{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:15px}.filters input{width:min(350px,100%);padding:10px 14px}.filters .sub{margin-left:auto}.tablebox{overflow:auto;min-height:180px;border:1px solid var(--line);border-radius:8px;flex:1;background:#fffefa}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}th{position:sticky;top:0;background:#e9ede9;color:#506264;font-weight:500;z-index:1}th,td{padding:13px 16px}td{border-bottom:1px solid #eeefea}td.num,th.num{text-align:right}tr[data-action]{cursor:pointer}tr[data-action]:hover{background:#f6ede5}.textbtn{color:var(--rust);font-weight:500;font-size:13px}.tablePage .note{padding-top:10px}.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}.tile{display:block;text-align:left}.tile div{background:#eeefe9;aspect-ratio:1.63;overflow:hidden;border-radius:6px}.tile b{display:block;font-size:15px;margin-top:9px;font-weight:500}.galleryPage h3{font-size:18px;margin:24px 0 13px}.zones .stage{display:flex;align-items:center;justify-content:center}.planwrap{width:min(98%,calc((100dvh - 120px)*1.465));position:relative;aspect-ratio:22/15}.planwrap>img,.planwrap>svg{position:absolute;inset:0;width:100%;height:100%}.ztag{position:absolute;padding:5px 11px;background:#fffefaf2;box-shadow:0 2px 8px #283c4122;transform:translate(-50%,-50%);font-size:13px;border-radius:4px;white-space:nowrap}.ztag.on{background:var(--ink);color:white}.zoneinfo{padding:15px 0;border-top:1px solid var(--line);margin-top:20px}.zoneinfo p{line-height:1.95;color:#536669;font-size:14px}.dot{display:inline-block;height:11px;width:11px;border-radius:50%}
+dialog{padding:0;border:0;border-radius:12px;max-width:94vw;max-height:92dvh;width:min(920px,94vw);color:inherit;background:var(--paper);box-shadow:0 20px 80px #0003}dialog::backdrop{background:#16252799;backdrop-filter:blur(5px)}.modalhead{padding:15px 22px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:16px}.modalhead h2{font-size:19px}.modalbody{padding:23px;overflow:auto;max-height:calc(90dvh - 75px)}.modalbody p{line-height:1.95;margin-bottom:14px}.modalbody h3{font-size:16px;margin:14px 0 6px}.imageDialog{width:min(1360px,95vw)}.imageDialog img{display:block;width:100%;max-height:76dvh;object-fit:contain}.detail{display:grid;grid-template-columns:1.1fr 1fr;gap:22px}.detail .stage{min-height:350px;border-radius:6px}.kv{display:flex;gap:16px;border-bottom:1px solid #e1e3de;padding:8px 0;font-size:13px;overflow-wrap:anywhere;justify-content:space-between}.kv span:first-child{flex:none;color:var(--sub)}.kv input{width:94px}.detail .note{margin:9px 0}.detail .hint{display:none}.detail .ctrl{bottom:10px;right:10px}.galleryPage .toggle{margin:0}.empty{text-align:center;padding:40px}.step .hint{display:none}.screenonly{display:none}button:active{transform:translateY(1px)}
+@media(max-width:1120px){header{gap:10px;padding:0 2.5vw}.brand{font-size:16px;gap:7px}.brand svg{width:39px}nav{gap:19px}nav button{font-size:14px}.intro{padding-left:4%;width:37%}.intro h1{font-size:4.35vw}.intro .row{gap:12px}.intro .primary{padding:12px 15px}.hero .stage{left:35%}.hint{left:12%;transform:none}.strip{padding-inline:4%}.side{width:295px;padding:23px 18px}.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:820px){header{height:auto;display:grid;grid-template-columns:1fr auto;padding:10px 18px 0;gap:4px}nav{grid-row:2;grid-column:1/-1;overflow:auto;gap:24px;height:45px;scrollbar-width:none}.tools .ico{width:34px}.brand svg{height:35px}main{height:auto;min-height:0}.hero{display:block;flex:none}.intro{width:100%;padding:28px 6% 0}.intro h1{font-size:clamp(30px,6vw,44px);margin:10px 0 12px}.intro h1 br{display:none}.intro p{max-width:40em;font-size:14px}.metrics{margin-top:20px}.intro .row{margin-top:18px}.hero .stage{position:relative;inset:auto;height:clamp(300px,70vw,470px)}.ctrl{right:14px;bottom:12px}.compass{right:15px;top:12px;transform:scale(.72)}.hint{left:17px;bottom:21px;font-size:11px}.strip{overflow:auto;gap:14px;padding:18px;scrollbar-width:thin}.thumb{min-width:150px}.thumb .pic{height:93px}.workspace{flex-direction:column;height:auto}.workspace>.stage{order:-1;min-height:380px;height:51dvh;flex:none}.side{width:100%;border-top:1px solid var(--line);border-right:0;padding:20px}.modelviews{grid-template-columns:repeat(3,1fr)}.side .scroll{max-height:40dvh}.stage .caption{top:15px;left:16px}.caption p{font-size:12px}.foot{left:14px;bottom:18px}.foot .legend{display:none}.step .stage canvas{height:69%;top:18%}.page{padding:18px;height:auto}.tablePage{height:calc(100dvh - 104px);min-height:600px}.filters input{width:100%}.detail{grid-template-columns:1fr}.detail .stage{min-height:250px}.gallery{gap:20px 12px}.gallery .tile b{font-size:13px}.planwrap{width:100%}.ztag{font-size:10px;padding:3px 6px}.pagehead h2,.side h2{font-size:22px}.filters .sub{margin:0}.modalhead{padding:11px}.modalbody{padding:14px}.modalhead h2{font-size:16px}.row{gap:6px}.zones .stage{min-height:310px;height:42dvh}.tools{gap:1px}.tools i{display:none}}
+.zoneDesk{height:100%;display:grid;grid-template-columns:minmax(0,1.27fr) minmax(395px,1fr)}
+.zoneMap{display:flex;flex-direction:column;min-width:0;overflow:auto;align-items:center;background:radial-gradient(ellipse at center,#fffefa,#f1f1e9);padding:clamp(20px,3vh,42px) 2vw 18px}
+.zoneHeading{position:relative;width:100%;padding-left:1vw}
+.zoneHeading h2,.zoneReader h2{font-size:clamp(22px,1.8vw,32px);letter-spacing:.03em}
+.zoneHeading .compass{right:1vw;top:0}
+.zoneDrawing{flex:1;width:100%;display:grid;place-items:center;min-height:245px}
+.zoneDesk .planwrap{width:min(100%,max(360px,calc((100dvh - 337px)*1.466)));max-width:100%}
+.overlay polygon{cursor:pointer;fill-opacity:.13;stroke-width:1;transition:fill-opacity .16s}
+.overlay polygon:hover{fill-opacity:.3}
+.overlay polygon.on{fill-opacity:.44;stroke-width:4}
+.zoneDesk .ztag{font-size:clamp(11px,.92vw,15px);gap:4px;padding:6px 9px;border:1px solid #23383b21}
+.zoneDesk .ztag:active{transform:translate(-50%,-50%)}
+.zoneDesk .ztag svg{position:static;width:15px;height:15px}
+.ztag:hover,.zoneDesk .ztag.on{color:white;background:var(--ink);z-index:1}
+.zoneChoices{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 6px;padding:8px 0}
+.zoneChoice{font-size:13px;gap:6px;padding:6px 10px;border:1px solid transparent;border-radius:5px}
+.zoneChoice.on,.zoneChoice:hover{background:#fffefa;border-color:#d6dbd4}
+.zoneChoice.on{font-weight:700}
+.zoneChoice .dot{width:9px;height:9px}
+.zoneReader{border-left:1px solid var(--line);padding:clamp(18px,3vh,42px) clamp(20px,2.5vw,65px);overflow:auto;background:#fffefa}
+.zoneTop,.zoneTop span,.zoneExpand{display:flex;align-items:center;gap:8px}
+.zoneTop{justify-content:space-between;color:var(--rust);font-size:14px;font-weight:600;margin-bottom:7px}
+.zoneTop small,#zoneCount{font-size:13px;font-weight:400;color:var(--sub);font-variant-numeric:tabular-nums}
+.zoneReader .row{gap:7px}
+.zoneReader .ico{width:32px;height:32px;border:1px solid var(--line);border-radius:50%}
+.zoneReader .ico svg{width:16px}
+.zoneHero{display:block;width:100%;aspect-ratio:1.6;position:relative;overflow:hidden;border-radius:7px;background:#eee9df;margin-top:14px;cursor:zoom-in}
+.zoneDesk #zonePic,.zoneDesk img.photo{display:block;width:100%;height:100%}
+.zoneHero img{transition:transform .4s}
+.zoneHero:hover img{transform:scale(1.022)}
+.zoneExpand{position:absolute;right:12px;bottom:12px;color:white;padding:6px 10px;font-size:12px;background:#152d37cc;border-radius:5px}
+.zoneExpand svg{width:15px;height:15px}
+#shotName{font-size:14px;font-weight:600;margin:10px 0}
+#zoneStrip{display:flex;gap:2%;margin:0 0 17px}
+.miniShot{display:block;width:18.4%;aspect-ratio:1.6;overflow:hidden;border-radius:4px;opacity:.73}
+.miniShot:hover,.miniShot.on{opacity:1}
+.miniShot.on{outline:2px solid var(--rust);outline-offset:2px}
+#zoneText{color:#526465;font-size:14px;line-height:1.85;border-top:1px solid var(--line);padding-top:14px}
+#zoneLinks .chip{font-size:12px;padding:6px 9px}
+.zoneDialog .modalbody{padding:8px}
+.zoneDialog img.photo{object-fit:contain}
+@media(max-width:1100px){.zoneDesk .ztag{padding:4px 6px}.zoneDesk .ztag:not(.on) svg{display:none}.zoneChoice{padding:5px 7px}.zoneReader .split{gap:7px}}
+@media(max-width:820px){
+.zoneDesk{display:block;height:auto}
+.zoneMap{padding:16px 12px 10px}
+.zoneHeading{padding-left:5px}
+.zoneDesk .planwrap{width:min(100%,535px)}
+.zoneDrawing{min-height:0}
+.zoneChoices{gap:3px}
+.zoneChoice{font-size:12px}
+.zoneReader{padding:18px;border-left:none;border-top:1px solid var(--line);overflow:visible}
+.zoneDesk .ztag{font-size:10px;padding:4px 5px}
+.zoneDesk .ztag svg{display:none}
+.zoneReader .row{gap:4px}
+.zoneDialog .modalhead{flex-wrap:wrap;gap:5px}
+.zoneDialog .modalhead .row{margin-left:auto}
+.zoneDialog .modalbody{max-height:calc(90dvh - 120px)}
+.zoneDialog img.photo{max-height:calc(90dvh - 140px)}
+}
+@media(max-width:420px){.zoneDesk .ztag[data-v="1"]{left:24%!important}.zoneDesk .ztag[data-v="2"]{left:43%!important}.zoneReader h2{font-size:19px}}
+.atlasHead{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.atlasHead h2{font-size:28px}.tabbar{display:flex;gap:4px;flex-wrap:wrap;padding:4px;background:#eaece6;border-radius:7px}.tabbar button{padding:8px 17px;border-radius:4px;font-size:14px}.tabbar button.on{background:#fffdf7;color:#94452c;font-weight:700;box-shadow:0 1px 3px #283e3520}
+.atlasLayout,.sysLayout{display:grid;grid-template-columns:minmax(0,2.8fr) minmax(228px,1fr);align-items:start;gap:clamp(20px,3vw,56px)}
+.sheetBoard,.sysVisual{background:#f2f1e9;border:1px solid #d7dbd1;border-radius:8px;overflow:hidden}
+.drawingSheet{display:block;width:100%;position:relative;cursor:zoom-in}.drawingSheet img{display:block;width:100%;height:auto;max-height:72vh;object-fit:contain}.enlarge{position:absolute;top:11%;right:2%;display:flex;align-items:center;gap:5px;background:#fffef9e8;color:#334b48;border:1px solid #d8ddd5;border-radius:5px;padding:4px 8px;font-size:12px}.enlarge svg{width:14px}
+.sheetNote,.sysCopy{padding:10px 0}.sheetNote h3,.sysCopy h2,.waterCard h2{font-size:25px;margin-bottom:12px}.sheetNote p,.sysCopy p,.waterCard p,.waterDetail p{color:#506364;font-size:15px;line-height:1.95}.factList{margin:20px 0}.sysLayout{grid-template-columns:minmax(0,1.45fr) minmax(310px,1fr);align-items:center}.sysVisual .tabbar{width:max-content;margin:10px auto 16px}.sysVisual .enlarge{top:16px}.sysCopy h3,.waterDetail h3{margin:18px 0 6px;font-size:17px}.flowline{list-style:none;display:flex;align-items:center;flex-wrap:wrap;padding:0;margin:20px 0;gap:5px;color:#225e59;font-size:14px;font-weight:600}.flowline li{padding:7px 0}.flowline li+li:before{content:'→';color:#8da099;margin-right:5px}.pvFacts,.waterCols{display:grid;grid-template-columns:1fr 1fr;gap:20px}.pvFacts{margin:20px 0;border-block:1px solid #cdd5cb;padding:12px}.pvFacts strong,.pvFacts span{display:block}.pvFacts strong{font-size:34px;color:#245c55}.pvFacts span,.waterDetail small{font-size:13px;color:#617578}.waterCard,.waterDetail{padding:clamp(20px,3vw,42px);background:#edf3ef;border:1px solid #cedbd1;border-radius:8px}.waterCard:nth-child(2){background:#eff4f5}.waterDetail{margin-top:20px;background:#f7f5ed}.waterDetail h3{margin-top:0}.waterDetail small{display:block;margin-top:14px}.waterCard .flowline{padding:14px 0 0;border-top:1px solid #b7c9c0}
+@media(min-width:821px){header{padding-inline:2vw;gap:12px}nav{gap:clamp(8px,1.15vw,20px)}nav button{font-size:clamp(12px,1vw,15px)}.brand{font-size:clamp(14px,1.25vw,20px)}}
+@media(max-width:980px){.atlasLayout,.sysLayout{grid-template-columns:1fr}.sheetNote,.sysCopy{padding:0}.waterCols{grid-template-columns:1fr}.tabbar button{padding:7px 11px}.enlarge{font-size:10px}.atlasHead{margin-bottom:12px}}
+
+
+.waterDrawing{border:1px solid #cdd9d2;background:#faf9f3;border-radius:8px;overflow:hidden;margin-bottom:18px}.waterDrawing img{max-height:41vh}.waterDrawing .enlarge{top:9px}.waterCard .flowline{display:none}#zoneStrip{flex-wrap:wrap;row-gap:8px} .zoneReader .miniShot{flex-shrink:0}nav{min-width:0;overflow-x:auto}nav button{flex:none}
+.siteDetailBar{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px;border-top:1px solid var(--line);background:#f8f7f1}
+.aiGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,32px)}
+.aiGrid article{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fffefa}
+.aiImage{width:100%;display:block;background:#f5f4ed;cursor:zoom-in;border-bottom:1px solid var(--line)}
+.aiImage img{width:100%;height:clamp(160px,17vw,310px);object-fit:cover;display:block}
+.aiGrid article:first-child .aiImage img,.aiGrid article:last-child .aiImage img{object-fit:contain}
+.aiCopy{display:flex;flex:1;flex-direction:column;padding:clamp(17px,2vw,30px)}.aiCopy h3{font-size:23px;margin:0}.aiCopy p{color:#42565a;line-height:1.85;margin:12px 0}.aiCopy .note{font-size:13px;color:#586b69;border-top:1px solid var(--line);padding-top:14px}.aiCopy .textbtn{align-self:flex-start;margin-top:auto}.siteDetailBar .chip:focus-visible,.aiPage button:focus-visible{outline:2px solid var(--rust);outline-offset:-2px}
+@media(max-width:820px){.aiGrid{grid-template-columns:1fr}.aiImage img{height:210px}}
+:root{--forest:#193d36;--copper:#95512c;--paper:#f8f6ef;--ink:#203632}
+#chapterPick{display:none}
+main:has(.folio){height:auto;min-height:0}
+.folio{max-width:1800px;margin:auto;padding:clamp(14px,2.1vw,35px) clamp(16px,3.8vw,70px) 44px}
+.folioLead{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.36fr);background:var(--forest);color:#fffcef;overflow:hidden;border-radius:4px}
+.leadCopy{display:flex;align-items:start;flex-direction:column;padding:clamp(32px,3.6vw,68px);background:linear-gradient(140deg,#224a40,#183b34 63%,#173730)}
+.place{display:flex;gap:8px;align-items:center;color:#e8d4ac;font-size:13px;letter-spacing:.13em}.place svg{width:16px}
+.leadCopy h1,.folioIndex h2{font-family:"Noto Serif SC","Songti SC","SimSun",serif}
+.leadCopy h1{font-size:clamp(37px,3.5vw,69px);line-height:1.26;letter-spacing:.04em;margin:22px 0 18px;color:#fffaf0}
+.leadCopy>p{color:#d7e1d8;line-height:1.9;font-size:clamp(14px,1.05vw,17px);max-width:30em}
+.leadActions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:25px 0 32px}.leadPlay{background:#eed6a9;color:#253b32;font-weight:700;padding:11px 16px;border-radius:3px}.leadPlay:hover{background:#ffe9ba;color:#173b32}.leadModel{color:#f0e8d5}.leadModel:hover{color:white}
+.leadMetrics{display:flex;gap:clamp(12px,2.1vw,38px);padding-top:20px;margin-top:auto;border-top:1px solid #688274;width:100%}
+.leadMetrics button{color:#f4ebd7;display:grid;justify-items:start;justify-content:start;gap:2px}.leadMetrics strong{font:normal clamp(24px,2.25vw,43px)/1.12 Georgia,serif;font-variant-numeric:tabular-nums}.leadMetrics span{font-size:12px;color:#d7dfd5}
+.plate{position:relative;min-width:0;min-height:0;background:#ddd9c9}.plateImage,.plateImage img{width:100%;height:100%;display:block}.plateImage{position:absolute;inset:0;cursor:zoom-in}.plateImage img{object-fit:cover}.plate-atmosphere img{object-position:50% 58%}.plate-siteplan img{object-fit:contain;background:#f7f6f1}
+.plateFoot{position:absolute;bottom:0;left:0;right:0;padding:60px 24px 20px;display:flex;align-items:end;justify-content:space-between;gap:12px;background:linear-gradient(transparent,#18221ae0);color:#fff;pointer-events:none}.plateFoot small,.plateFoot b{display:block}.plateFoot small{font-size:11px;color:#efebdc;letter-spacing:.06em}.plateFoot b{font-size:18px;margin-top:2px}.plateTabs{display:flex;align-items:center;border:1px solid #ffffff73;border-radius:4px;background:#162c27c9;padding:3px;pointer-events:auto}.plateTabs button{padding:5px 8px;color:#f4f1e7;font-size:12px;white-space:nowrap}.plateTabs [aria-pressed=true]{background:#f1e7d3;color:#243d34;border-radius:2px}
+.folioIndex{margin-top:30px}.folioIndex h2{font-size:25px;margin-bottom:14px}.featureGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,26px)}.feature{display:block;text-align:left;border:1px solid #d7d9cd;background:#fffdf7;border-radius:4px;overflow:hidden}.featureImg{height:clamp(128px,12vw,215px);background:#efeee7;overflow:hidden}.featureImg img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .3s}.feature-steel img{object-fit:contain}.feature:hover img{transform:scale(1.035)}.featureCap{padding:14px 16px;display:flex;justify-content:space-between;align-items:center}.featureCap h3{font-size:18px}.featureCap p{font-size:13px;color:#586b62;margin-top:2px}.featureCap svg{width:17px;color:var(--copper)}
+.readZoom{border:1px solid var(--line);border-radius:4px;padding:4px 8px;white-space:nowrap;font-size:13px}
+.readFrame{width:100%;height:min(74dvh,900px);overflow:auto;overscroll-behavior:contain}.readFrame img{height:100%;width:100%;max-height:none;object-fit:contain}.readFrame.magnified{cursor:grab}.readFrame.magnified:active{cursor:grabbing}.readFrame.magnified img{width:200%;height:auto;max-height:none;max-width:none}
+@media(max-width:1050px){.plateFoot{flex-wrap:wrap}.leadCopy{padding:28px}.leadActions{gap:12px}.leadCopy h1{font-size:37px}}
+@media(max-width:820px){header{display:flex;align-items:center;height:62px;gap:7px;padding:0 12px}header nav{display:none}header .brand{margin-right:auto;gap:5px;font-size:14px}header .brand svg{width:30px}#chapterPick{display:block;border:1px solid #c9cfc2;background:#f6f4ec;border-radius:4px;font-size:13px;max-width:112px;padding:6px 3px}.tools{gap:0}.tools .ico{width:27px;height:34px}.tools .ico+button{margin-left:0}.tools i{display:none}main{height:calc(100dvh - 62px)}.folioLead{display:flex;flex-direction:column}.leadCopy{padding:25px}.leadCopy h1{font-size:38px;margin:15px 0 10px}.leadCopy h1 br{display:block}.leadCopy>p{font-size:14px}.leadActions{margin:18px 0}.leadMetrics{padding-top:14px;gap:28px}.plate{height:clamp(255px,56vw,370px)}.plateFoot{padding:42px 15px 13px}.folioIndex{margin-top:24px}.featureGrid{grid-template-columns:1fr}.feature{display:grid;grid-template-columns:35% 1fr}.featureImg{height:106px}.readFrame{height:66dvh}.modalhead .row{gap:2px}.imageDialog .modalhead h2{font-size:15px}.imageDialog .modalhead .ico{width:28px}}
+@media(max-width:380px){header .brand{font-size:12px}.leadCopy h1{font-size:32px}.leadCopy{padding:20px}.plateFoot b{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+.folioLead{grid-template-columns:minmax(0,.84fr) minmax(0,1.42fr)}
+.leadCopy{padding:clamp(25px,3vw,56px)}
+.leadCopy h1{font-size:clamp(34px,3.24vw,61px)}
+.plate{display:grid;grid-template-rows:1fr auto;background:#173830}
+.plateImage{position:relative;min-height:0;aspect-ratio:auto}
+.plateImage img{position:absolute;inset:0;object-fit:cover}
+
+
+.plateFoot{position:relative;background:#142f2c;padding:13px clamp(12px,1.4vw,24px);align-items:center;flex-wrap:wrap}
+.plateFoot b{font-size:16px}.plateTabs{margin-left:auto}
+.plateTabs button{padding:6px clamp(5px,.6vw,11px)}
+.folioIndex .idxHead{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.idxHead button{color:var(--copper);font-weight:bold;font-size:14px}
+@media(min-width:821px) and (max-width:1200px){
+ .folioLead{grid-template-columns:minmax(330px,.8fr) 1.3fr}
+ .leadCopy{padding:23px}.leadCopy h1{font-size:32px;margin:14px 0}.leadCopy>p{font-size:13px}
+ .leadActions{margin:17px 0;gap:10px;font-size:13px}.leadMetrics{padding-top:14px}
+ .plateFoot{gap:8px}.plateFoot>div:first-child{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+}
+@media(max-width:820px){
+ .plate{height:auto;order:-1}.plateImage{height:auto;aspect-ratio:1.5;width:100%}
+ .plateFoot{padding:10px 12px;gap:8px}.plateFoot>div:first-child{display:flex;gap:10px;align-items:center;flex-direction:row-reverse}
+ .plateFoot b{font-size:14px}.plateTabs{margin:auto}.plateTabs button{padding:4px 7px}
+ .leadCopy{padding:22px}.leadCopy h1{margin:10px 0;font-size:32px}.leadCopy h1 br{display:none}
+ .leadActions{font-size:14px}.leadMetrics{justify-content:space-between;gap:8px}
+}
+.study{max-width:1680px;margin:auto;padding:clamp(18px,2.6vw,44px) 4%;overflow:auto;height:100%}
+.studyHead,.studyTools,.studyLinks,.studyPick,.studyNumbers,.studyFields{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.studyHead,.studyTools,.studyFields{justify-content:space-between}
+.studyHead{margin-bottom:22px}.studyHead h2{font-size:28px}
+.studyBody{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:clamp(24px,3vw,60px);align-items:start}
+.studyView{min-width:0}
+.studyText{border-top:2px solid #28554c;padding-top:18px}
+.studyText h3{font:700 clamp(24px,2vw,34px)/1.38 'Songti SC',SimSun,serif;margin:9px 0 16px}
+.studyText p{line-height:1.9;font-size:15px;color:#445c57;margin:9px 0}
+.studyText .studyNote,.studyNote{font-size:13px;color:#5b706a;line-height:1.7}
+.studyTag{color:#95512c;font-size:13px;letter-spacing:.08em}
+.studyLinks{padding-top:16px;margin:15px 0;border-top:1px solid #ccd3ca;gap:10px 22px}
+.studyLinks button,.studyTools button{font-size:14px;color:#8d4628}
+.studyTools{margin:14px 0}.studyTools small{font-size:13px;color:#506364}
+.studyPick{gap:6px}.studyPick button,.studyFields button{font-size:14px;padding:7px 13px;border:1px solid #cad0c5;border-radius:4px}
+.studyPick button[aria-pressed=true],.studyFields button[aria-pressed=true]{color:white;background:var(--forest);border-color:var(--forest)}
+.studyFigure{position:relative;width:100%;aspect-ratio:1.5;overflow:hidden;background:radial-gradient(#fffef9,#e9e7de);border-radius:4px;display:block}
+.studyFigure img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;display:block}
+
+
+
+
+
+
+
+.studyFigure{cursor:zoom-in}.studyFields{margin:12px 0;border-bottom:1px solid var(--line);padding-bottom:12px}
+.studyFields select{width:100%;max-width:100%;padding:10px;background:#fffef9;border:1px solid #bec7bb;border-radius:4px}
+.studyNumbers{gap:12px 22px;padding:15px 0;border-block:1px solid #ced4ca;margin:12px 0}
+.studyNumbers b,.studyNumbers small{display:block}.studyNumbers b{font:normal 30px Georgia;color:#1b4e46}
+.studyNumbers small{font-size:12px;color:#5a6c68}
+.pvStudy{background:#e9ede7;display:block;width:100%;height:auto;stroke:none;fill:#284b44;border-radius:5px}
+.studyLayers{max-height:215px;overflow:auto}.studyLayers button{display:flex;justify-content:space-between;padding:9px 4px;border-bottom:1px solid var(--line);width:100%;font-size:14px;text-align:left}.studyLayers b{white-space:nowrap}
+@media(max-width:920px){.studyBody{grid-template-columns:1fr;gap:12px}.studyHead{margin-bottom:14px}.studyHead .tabbar{width:100%}.studyHead button{flex:1;padding:8px 3px;white-space:nowrap;font-size:13px}.studyText{padding-top:12px}.studyText h3{margin:5px 0 10px}.studyTools{gap:8px;margin:10px 0}.studyTools button{font-size:13px}.studyPick button{padding:6px 9px}}
+
+
+.plate .plateImage{aspect-ratio:1.5;min-height:100%}
+@media(max-width:475px){.leadCopy h1 br{display:block}.leadCopy h1{font-size:clamp(26px,8.3vw,34px)}}
+.plate-main .plateImage img{object-fit:contain;background:radial-gradient(ellipse at 50% 40%,#fffef9,#e9e7de)}.plate-main{background:#e9e7de}</style></head><body><header><button class="brand" data-action="nav" data-v="0"><svg viewBox="0 0 52 42"><path d="M2 31 18 8 24 17 31 5 50 31 37 31 30 21 25 29 19 21 12 31Z"/><path d="M9 37H43"/></svg>佳琼镇医疗服务站</button><nav id="nav" aria-label="项目章节"></nav><select id="chapterPick" aria-label="切换项目章节"></select><div class="tools" id="tools"></div></header><main id="app"></main><dialog id="modal"></dialog>
+<script>const [info,items,steps]=[{"3":["屋面支座",3,7850,"2-1 地上构件系统 - 结构构件系统::钢结构产业模块::钢结构网架交付单元::屋面支座"],"4":["三角网架单元",5,7850,"2-1 地上构件系统 - 结构构件系统::钢结构产业模块::钢结构网架交付单元::三角网架单元"],"5":["拼缝及高差连接杆",4,7850,"2-1 地上构件系统 - 结构构件系统::钢结构产业模块::钢结构网架交付单元::拼缝及高差连接杆"],"6":["节点接收端连接件",4,7850,"2-1 地上构件系统 - 结构构件系统::钢结构产业模块::钢结构网架交付单元::节点接收端连接件"],"7":["连接螺栓组件",5,7850,"2-1 地上构件系统 - 结构构件系统::钢结构产业模块::钢结构网架交付单元::连接螺栓组件"],"9":["焊接环梁",3,7850,"2-1 地上构件系统 - 结构构件系统::钢结构产业模块::钢结构框架交付单元::焊接环梁"],"10":["屋檐悬挑支臂",6,7850,"2-1 地上构件系统 - 结构构件系统::钢结构产业模块::钢结构框架交付单元::屋檐悬挑支臂"],"11":["梁下承压分配件_材料待深化",2,2400,"2-1 地上构件系统 - 结构构件系统::钢结构产业模块::钢结构框架交付单元::梁下承压分配件_材料待深化"],"14":["墙内拉结带_材料待深化",1,2400,"2-1 地上构件系统 - 结构构件系统::混凝土结构产业模块::混凝土框架交付单元::墙内拉结带_材料待深化"],"18":["收分基座主体",0,2300,"2-5 地上构件系统 - 环境构件系统::铺地平台产业模块::平台交付单元::收分基座主体"],"20":["室外平台铺地板",14,2300,"2-5 地上构件系统 - 环境构件系统::铺地平台产业模块::铺地交付单元::室外平台铺地板"],"23":["藏式栏柱含柱帽",15,650,"2-5 地上构件系统 - 环境构件系统::扶栏产业模块::栏杆交付单元::藏式栏柱含柱帽"],"24":["扶手横杆",15,650,"2-5 地上构件系统 - 环境构件系统::扶栏产业模块::栏杆交付单元::扶手横杆"],"25":["双菱形折线饰板",15,650,"2-5 地上构件系统 - 环境构件系统::扶栏产业模块::栏杆交付单元::双菱形折线饰板"],"29":["踏步",14,2300,"2-5 地上构件系统 - 环境构件系统::台阶坡道产业模块::台阶交付单元::踏步"],"30":["台阶侧缘板",14,2300,"2-5 地上构件系统 - 环境构件系统::台阶坡道产业模块::台阶交付单元::台阶侧缘板"],"33":["贴坡碎石饰面单元",14,2300,"2-5 地上构件系统 - 环境构件系统::挡土产业模块::护坡交付单元::贴坡碎石饰面单元"],"37":["屋面边界收口板",7,1700,"2-2 地上构件系统 - 围护构件系统::屋面产业模块::坡屋面交付单元::屋面边界收口板"],"38":["三角复合屋面板",7,300,"2-2 地上构件系统 - 围护构件系统::屋面产业模块::坡屋面交付单元::三角复合屋面板"],"39":["屋面密封接缝盖条",8,2700,"2-2 地上构件系统 - 围护构件系统::屋面产业模块::坡屋面交付单元::屋面密封接缝盖条"],"40":["檐口封边板",8,2700,"2-2 地上构件系统 - 围护构件系统::屋面产业模块::坡屋面交付单元::檐口封边板"],"43":["高低屋面LowE玻璃单元",7,1650,"2-2 地上构件系统 - 围护构件系统::幕墙产业模块::透明幕墙交付单元::高低屋面LowE玻璃单元"],"46":["藏式LowE双扇保温门",10,850,"2-2 地上构件系统 - 围护构件系统::门窗产业模块::门交付单元::藏式LowE双扇保温门"],"47":["门洞收口框",10,780,"2-2 地上构件系统 - 围护构件系统::门窗产业模块::门交付单元::门洞收口框"],"49":["LowE带窗单元",10,1650,"2-2 地上构件系统 - 围护构件系统::门窗产业模块::墙窗交付单元::LowE带窗单元"],"52":["土墙承重墙垛",2,1850,"2-2 地上构件系统 - 围护构件系统::外墙产业模块::复合外墙交付单元::土墙承重墙垛"],"53":["暖白收分土墙",1,1850,"2-2 地上构件系统 - 围护构件系统::外墙产业模块::复合外墙交付单元::暖白收分土墙"],"57":["门斗地坪板",10,2300,"2-4 地上构件系统 - 内装构件系统::地面产业模块::铺贴地面交付单元::门斗地坪板"],"59":["后勤区地板",12,1500,"2-4 地上构件系统 - 内装构件系统::地面产业模块::直铺地面交付单元::后勤区地板"],"60":["候诊与健康教育区地板",12,1500,"2-4 地上构件系统 - 内装构件系统::地面产业模块::直铺地面交付单元::候诊与健康教育区地板"],"62":["观察输液区地板",12,1500,"2-4 地上构件系统 - 内装构件系统::地面产业模块::直铺地面交付单元::观察输液区地板"],"65":["门斗保温侧隔墙",10,450,"2-4 地上构件系统 - 内装构件系统::隔墙产业模块::板材隔墙交付单元::门斗保温侧隔墙"],"71":["门斗保温顶板",10,450,"2-4 地上构件系统 - 内装构件系统::顶面产业模块::铺贴顶面交付单元::门斗保温顶板"],"73":["随屋面折坡吊顶板",11,650,"2-4 地上构件系统 - 内装构件系统::顶面产业模块::架空顶面交付单元::随屋面折坡吊顶板"],"79":["治疗床",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::承托家具交付单元::治疗床"],"81":["观察床",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::承托家具交付单元::观察床"],"89":["污物暂存柜",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::收纳家具交付单元::污物暂存柜"],"93":["洗手盆",13,2300,"2-4 地上构件系统 - 内装构件系统::集成式卫生间产业模块::卫生间设备交付单元::洗手盆"],"96":["藏式绛红饰带",12,650,"2-4 地上构件系统 - 内装构件系统::陈设产业模块::审美陈设交付单元::藏式绛红饰带"],"97":["藏式赭金饰带",12,650,"2-4 地上构件系统 - 内装构件系统::陈设产业模块::审美陈设交付单元::藏式赭金饰带"],"98":["藏式靛蓝饰带",12,650,"2-4 地上构件系统 - 内装构件系统::陈设产业模块::审美陈设交付单元::藏式靛蓝饰带"],"99":["藏式几何菱纹饰片",12,650,"2-4 地上构件系统 - 内装构件系统::陈设产业模块::审美陈设交付单元::藏式几何菱纹饰片"],"104":["顺屋面三角光伏组件",9,800,"2-3 地上构件系统 - 设备构件系统::可再生能源产业模块::光能交付单元::顺屋面三角光伏组件"],"109":["候诊区东侧藏式彩绘长榻",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::承托家具交付单元::候诊区东侧藏式彩绘长榻"],"110":["候诊区西侧藏式矮几",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::作业家具交付单元::候诊区西侧藏式矮几"],"112":["西侧诊疗分区彩绘矮柜",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::收纳家具交付单元::西侧诊疗分区彩绘矮柜"],"113":["东侧诊疗分区彩绘矮柜",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::收纳家具交付单元::东侧诊疗分区彩绘矮柜"],"114":["药房彩绘工作台",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::作业家具交付单元::药房彩绘工作台"],"115":["药房靠边彩绘药柜",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::收纳家具交付单元::药房靠边彩绘药柜"],"116":["治疗区靠边器械柜",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::收纳家具交付单元::治疗区靠边器械柜"],"117":["全科诊室彩绘诊桌",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::作业家具交付单元::全科诊室彩绘诊桌"],"118":["全科诊椅",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::承托家具交付单元::全科诊椅"],"119":["全科诊察床",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::承托家具交付单元::全科诊察床"],"120":["观察区彩绘隔断柜",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::收纳家具交付单元::观察区彩绘隔断柜"],"121":["观察区绛红输液椅",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::承托家具交付单元::观察区绛红输液椅"],"122":["后勤靠墙藏式高柜",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::收纳家具交付单元::后勤靠墙藏式高柜"],"123":["共享厅彩绘候诊椅",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::承托家具交付单元::共享厅彩绘候诊椅"],"124":["挂号双高服务台",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::作业家具交付单元::挂号双高服务台"],"125":["带锁轮屏风",13,650,"2-4 地上构件系统 - 内装构件系统::隔墙产业模块::集成隔墙交付单元::带锁轮屏风"],"126":["诊疗区拼装地板",12,1500,"2-4 地上构件系统 - 内装构件系统::地面产业模块::直铺地面交付单元::诊疗区拼装地板"],"127":["共享厅双菱纹吊楣",11,650,"2-4 地上构件系统 - 内装构件系统::顶面产业模块::架空顶面交付单元::共享厅双菱纹吊楣"],"128":["宣教陈列架",13,650,"2-4 地上构件系统 - 内装构件系统::陈设产业模块::审美陈设交付单元::宣教陈列架"],"129":["邦典织纹拼花面层",12,1500,"2-4 地上构件系统 - 内装构件系统::地面产业模块::直铺地面交付单元::邦典织纹拼花面层"],"130":["雪山长卷墙裙",12,650,"2-4 地上构件系统 - 内装构件系统::陈设产业模块::审美陈设交付单元::雪山长卷墙裙"],"131":["彩木叠顶与椽架",11,650,"2-4 地上构件系统 - 内装构件系统::顶面产业模块::架空顶面交付单元::彩木叠顶与椽架"],"132":["铜盏透光灯具",11,2700,"2-3 地上构件系统 - 设备构件系统::电气产业模块::照明交付单元::铜盏透光灯具"],"133":["彩绘柜门与花框",13,650,"2-4 地上构件系统 - 内装构件系统::陈设产业模块::审美陈设交付单元::彩绘柜门与花框"],"134":["休息角双菱纹扶手椅",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::承托家具交付单元::休息角双菱纹扶手椅"],"135":["休息角彩绘茶几",13,650,"2-4 地上构件系统 - 内装构件系统::家具产业模块::作业家具交付单元::休息角彩绘茶几"],"136":["门斗内门侧封板",10,650,"2-4 地上构件系统 - 内装构件系统::隔墙产业模块::板材隔墙交付单元::门斗内门侧封板"],"137":["外门侧保温封板",10,650,"2-2 地上构件系统 - 围护构件系统::门窗产业模块::门交付单元::外门侧保温封板"]},[],[["场地基座","场地整平、验槽与基础验收后，按分段定位施工收分基座，复核标高和出入口位置。",[18]],["墙体与拉结","分段施工收分土墙，随墙体施工设置拉结带，预留门窗洞口与预埋位置。",[53,14]],["墙垛与承压件","完成窗间墙垛，在集中受力处就位梁下承压分配件，复核顶标高。",[52,11]],["环梁与支座","分段吊装环梁并闭合，复核轴线，在环梁上定位屋面支座。",[9,3]],["网架骨架","搭设临时支撑，分区定位拼缝杆和高差连接杆，预装接收端连接件。",[5,6]],["三角网架拼装","对称吊装三角网架单元，逐区穿栓并临时固定。校正后终拧，按专项方案卸载。",[4,7]],["挑檐与板边","安装悬挑支臂，复核坡面边界与收口位置。",[10]],["屋面与高窗","按坡面分区铺设三角复合板，同步处理高低跨玻璃及边界收口。",[38,43,37]],["接缝与檐口","沿接缝铺设密封盖条，完成檐口封边与防水检查。",[39,40]],["屋面光伏","按分区定位光伏组件，复核固定、布线和检修条件。",[104]],["门窗与门斗","安装门洞收口框、保温门与带窗单元，完成门斗地坪、侧墙及顶板。",[47,46,49,57,65,71,136,137]],["吊顶与照明","隐蔽管线检查后，安装折坡吊顶、吊楣和彩木叠顶，分区布置灯具。",[73,127,131,132]],["室内饰面","铺设分区地材和拼花面层，安装窗下墙裙及彩绘饰带。",[59,60,62,126,129,130,96,97,98,99]],["诊疗与家具","就位卫生器具、诊桌、药柜和观察床，最后布置候诊座席与移动屏风。",[134,135,79,81,89,93,109,110,112,113,114,115,116,117,118,119,120,121,122,123,124,125,128,133]],["平台与踏步","完成护坡饰面，铺设室外平台与两侧台阶，收好踏步侧缘。",[33,20,29,30]],["栏杆与收尾","安装栏柱、横杆和双菱饰板，检查连接及门区通行条件，完成交付前复核。",[23,24,25]]]];</script><script>function fillDetails(list){items.push(...list)}</script><script src="data.js"></script><script>const assets={"main":"main.webp","alt":"alt.webp","steel":"steel.webp","plan":"plan.webp","cut":"cut.webp","top":"top.webp","north":"north.webp","south":"south.webp","east":"east.webp","west":"west.webp","i0":"i0.webp","i1":"i1.webp","i2":"i2.webp","i3":"i3.webp","i4":"i4.webp","i5":"i5.webp","i6":"i6.webp","i7":"i7.webp","i8":"i8.webp","i9":"i9.webp","i10":"i10.webp","i11":"i11.webp","i12":"i12.webp","i13":"i13.webp","i14":"i14.webp","i15":"i15.webp","i16":"i16.webp","i17":"i17.webp","i18":"i18.webp","i19":"i19.webp","siteplan":"siteplan.png","floorplan":"floorplan.webp","latrine":"latrine.webp","latrinecut":"latrinecut.webp","water":"water.webp","arrival24":"arrival24.webp","array24":"array24.png","atmosphere":"atmosphere.webp"};</script>
+<script>const $=s=>document.querySelector(s), app=$('#app'),modal=$('#modal')
+const icons={pin:'M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1116 0 M15 10a3 3 0 11-6 0 3 3 0 016 0',full:'M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5',info:'M22 12a10 10 0 11-20 0 10 10 0 0120 0 M12 11v6m0-10v.4',download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',right:'M4 12h16m-6-6 6 6-6 6',up:'M5 19 19 5M6 5h13v13',play:'M6 4v16l14-8Z',pause:'M8 5v14m8-14v14',prev:'M15 5 8 12l7 7',next:'M9 5l7 7-7 7',plus:'M4 12h16M12 4v16',minus:'M4 12h16',reset:'M3 11a9 9 0 119 10 9 9 0 01-7.7-4.4 M3 4v7h7',close:'M5 5l14 14M19 5 5 19',drag:'M6 8a6 6 0 0112 0v8a6 6 0 01-12 0z M12 6v4',box:'M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10',layers:'m2 7 10-5 10 5-10 5z M2 12l10 5 10-5M2 17l10 5 10-5',spin:'M5 8c2-1 4-2 7-2 6 0 10 3 10 6s-4 6-10 6S2 15 2 12 M4 3l1 5 5-1'}
+const ic=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[k]+'"/></svg>'
+const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const btn=(a,v,t,cl='',tip='')=>'<button class="'+cl+'" data-action="'+a+'" data-v="'+esc(v)+'" '+(tip?'title="'+tip+'" aria-label="'+tip+'"':'')+'>'+t+'</button>'
+const icon=(a,k,tip,v='')=>btn(a,v,ic(k),'ico',tip)
+const navs=['项目概览','三维模型','构建系统工序','构件清单','功能分区','图纸影像','建筑图纸','自保障设计','AI 应用']
+const groups=Object.keys(info).map(Number), fmt=(n,d=2)=>n==null?'待核':n.toLocaleString('zh-CN',{maximumFractionDigits:d})
+const byLayer={},counts=steps.map(()=>0),densities={}
+items.forEach((it,i)=>{(byLayer[it[0]]??=[]).push(i);counts[info[it[0]][1]]++})
+const presets={alt:[150,26],main:[-23,24],top:[180,90],plan:[180,90,{cut:true,interior:true}],north:[0,0],south:[180,0],east:[90,0],west:[270,0],cut:[-27,48,{cut:true}],steel:[155,23,{steel:true}]}
+const titles={alt:'高窗侧轴测',main:'入口侧轴测',top:'屋顶平面',plan:'室内平面',north:'北立面',south:'南立面',east:'东立面',west:'西立面',cut:'去屋顶轴测',steel:'钢网架',i0:'共享厅全景',i1:'挂号服务台',i2:'候诊长椅与山景墙',i3:'观察区望向共享厅',i4:'移动屏风与诊疗区',i5:'八角彩木叠顶'}
+Object.assign(titles,{i6:'彩绘诊桌与诊察床',i7:'诊室内侧望向屏风',i8:'药房工作台与药柜',i9:'药柜与取药台侧景',i10:'治疗床与器械柜',i11:'从通道看治疗区',i12:'观察区入口与输液座椅',i13:'观察床与输液椅侧景',i14:'后勤通道与暂存柜',i15:'储物高柜与共享厅',i16:'藏式休息角',i17:'候诊厅拼花与彩木叠顶',i18:'东入口门斗',i19:'西入口门斗',siteplan:'总平面图',floorplan:'首层平面图',water:'两路水源与储用流程',latrine:'独立旱厕',latrinecut:'分集箱与通风立管'})
+Object.assign(titles,{arrival24:'入口与车棚 · 总图局部',array24:'南侧地面光伏 · 总图局部',atmosphere:'共享厅光影 · AI 辅助氛围图'})
+const keys=[...Object.keys(titles).filter(k=>!k.startsWith('i')),...[17,0,1,2,5,6,7,8,9,10,11,4,12,13,3,14,15,16,18,19].map(i=>'i'+i)], pic=k=>'<img draggable="false" class="'+(k.startsWith('i')?'photo':'')+'" alt="'+titles[k]+'" src="'+assets[k]+'">'
+let page=0,step=0,only=false,timer,zone=0,activeKey='alt',galleryKey='i0',galleryTab=0,groupMode=true,q='',filter=-1,layerFilter=0,limit=100,stageId=0
+const state=new Map()
+let worker=null;
+let ready=false,busy=false,pending=new Map()
+function pump(){if(!ready||busy)return;for(const [id,m] of pending){pending.delete(id);if(!state.get(id)?.el.isConnected)continue;busy=true;worker.postMessage(m);return}}
+function startRenderer(){if(worker)return;
+worker=new Worker('render.js')
+worker.onmessage=({data:m})=>{
+ if(m.failed){worker.terminate();worker=null;for(const {el} of state.values())if(el.isConnected)el.querySelector('.hint').textContent='模型下载失败，请重新打开三维模型';return}if(m.ready){ready=true;pump();return}
+ busy=false;let s=state.get(m.id)
+ if(s&&s.el.isConnected&&m.rev>=s.last){
+  s.last=m.rev;s.c.width=m.w;s.c.height=m.h;s.c.getContext('2d').putImageData(new ImageData(m.image,m.w,m.h),0,0);s.ids=m.ids
+  s.el.querySelector('.poster')?.remove()
+ }
+ pump()
+}
+worker.postMessage({payload:true,info,layers:items.map(i=>i[0])})
+}
+function viewer(poster='',extra=''){
+ return '<div class="stage">'+(poster?'<img class="poster" src="'+assets[poster]+'" alt="">':'')+'<canvas aria-label="建筑三维模型，可拖动旋转和滚轮缩放"></canvas>'+extra+'<div class="ctrl">'+icon('zoom','minus','缩小',.8)+icon('zoom','plus','放大',1.25)+icon('reset','reset','恢复视角')+'</div><span class="hint">'+ic('drag')+'拖动旋转 · 滚轮缩放</span></div>'
+}
+function orientation(k){const [az,el,opts]=presets[k];return {az,el,...opts}}
+function mount(el,init,allow=true){
+ startRenderer();
+ const id=++stageId,c=el.querySelector('canvas');el.dataset.id=id
+ let s={id,c,el,opt:{...init},init:{...init},rev:0,last:0};state.set(id,s)
+ function draw(quick=false){
+  if(!el.isConnected||!c.clientWidth||!c.clientHeight)return
+  let scale=quick?Math.min(.8,620/c.clientWidth):Math.min(2.2,2200/c.clientWidth)
+  const w=Math.max(4,Math.round(c.clientWidth*scale)),h=Math.max(4,Math.round(c.clientHeight*scale))
+  const comp=el.querySelector('.compass svg')
+  if(comp)comp.style.transform='rotate('+(180-s.opt.az)+'deg)'
+  pending.set(id,{id,w,h,opt:{...s.opt,quick},rev:++s.rev});pump()
+ }
+ s.draw=draw;let drag=null
+ c.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,o:{...s.opt}};c.setPointerCapture(e.pointerId)}
+ c.onpointermove=e=>{
+  if(!drag)return
+  let x=e.clientX-drag.x,y=e.clientY-drag.y
+  if(Math.abs(x)+Math.abs(y)<4&&!drag.moved)return
+  drag.moved=true
+  if(e.shiftKey||e.buttons===2){s.opt.dx=(drag.o.dx||0)+x/c.clientWidth;s.opt.dy=(drag.o.dy||0)+y/c.clientHeight}
+  else{s.opt.az=drag.o.az+x*.48;s.opt.el=Math.max(-8,Math.min(90,drag.o.el+y*.33))}
+  draw(true)
+ }
+ c.oncontextmenu=e=>e.preventDefault()
+ c.onpointerup=e=>{
+  if(!drag)return
+  if(!drag.moved&&allow&&s.ids){let b=c.getBoundingClientRect(),i=s.ids[Math.floor((e.clientY-b.top)/b.height*c.height)*c.width+Math.floor((e.clientX-b.left)/b.width*c.width)]
+   el.querySelector('.selection')?.remove()
+   if(i>=0){const it=items[i];el.insertAdjacentHTML('beforeend','<div class="selection">'+icon('unpick','close','关闭')+'<b>'+esc(info[it[0]][0])+'</b><p>'+it[3]+' mm · '+volume(it)+'</p>'+btn('detail',i,'查看构件属性 '+ic('right'))+'</div>')}
+  }else draw()
+  drag=null
+ }
+ c.onpointercancel=()=>{drag=null;draw()}
+ c.onwheel=e=>{e.preventDefault();s.zoom(e.deltaY<0?1.13:1/1.13) }
+ s.zoom=n=>{s.opt.zoom=Math.max(.35,Math.min(18,(s.opt.zoom||1)*n));draw(true);clearTimeout(s.timeout);s.timeout=setTimeout(()=>draw(),180)}
+ s.ro=new ResizeObserver(()=>draw());s.ro.observe(c)
+}
+function clean(){for(const [k,s] of state)if(!s.el.isConnected){s.ro.disconnect();state.delete(k);pending.delete(k)}}
+function contours(){
+ const c=$('.terrain');if(!c)return
+ const w=c.width=2*c.clientWidth,h=c.height=2*c.clientHeight,ctx=c.getContext('2d')
+ ctx.strokeStyle='#9eaba667';ctx.lineWidth=1.15
+ for(const [cx,cy,max] of [[1.02,-.22,.55],[-.04,1.32,.48],[1.2,.86,.38]]){
+  for(let a=0;a<38;a++){
+   ctx.beginPath()
+   for(let t=0;t<=6.3;t+=.012){const r=(a+4)*max*w/43*(1+.065*Math.sin(5*t+a*.06)+.045*Math.sin(7*t)+.025*Math.cos(11*t+a*.13))
+    const x=w*cx+r*Math.cos(t),y=h*cy+r*.53*Math.sin(t)+.14*(x-w*cx)
+    ctx.lineTo(x,y)}
+   ctx.stroke()
+  }
+ }
+}
+
+const heroPlates=[
+ ['main','入口侧轴测','Rhino 建筑模型','建筑模型'],
+ ['atmosphere','共享厅的午后','AI 辅助氛围表现','室内氛围'],
+ ['i17','彩木叠顶与三角钢网架','Rhino 模型人视','模型人视'],
+ ['siteplan','从村道到双入口','12.24 场地总平面','场地总图']
+]
+let plateIndex=0
+function plateView(){
+ const [key,title,source]=heroPlates[plateIndex]
+ const box=$('.plate');box.className='plate plate-'+key
+ box.innerHTML=btn('image',key,pic(key),'plateImage','放大：'+title)+'<div class="plateFoot"><div><small>'+source+'</small><b>'+title+'</b></div><div class="plateTabs" aria-label="封面视图">'+heroPlates.map((v,i)=>'<button data-action="plate" data-v="'+i+'" aria-pressed="'+(i===plateIndex)+'">'+v[3]+'</button>').join('')+'</div></div>'
+}
+function home(){
+ const features=[['siteplan','场地与建筑','从村道、前坪到双层门斗','drawing',0],['steel','结构与装配','从场地基座到三角网架','nav',2],['i17','室内与功能','六个分区的模型人视','nav',4]]
+ app.innerHTML='<div class="folio"><section class="folioLead"><div class="leadCopy"><div class="place">'+ic('pin')+'西藏 · 那曲 · 班戈</div><h1>佳琼镇<br>乡村医疗服务站</h1><p>两座门斗连接一间共享候诊厅。高窗把光引入三角钢网架下方，平台栏杆上的双菱纹延续到彩绘木作与诊疗屏风。</p><div class="leadActions">'+btn('preset','main',ic('box')+'探索三维模型','leadPlay')+btn('drawing',0,'查看总平面 '+ic('right'),'leadModel')+'</div><div class="leadMetrics">'+[[fmt(items.length),'单体构件',3],[groups.length,'构件类别',3],[steps.length,'构建系统工序',2]].map(([v,n,j])=>btn('nav',j,'<strong>'+v+'</strong><span>'+n+'</span>')).join('')+'</div></div><div class="plate"></div></section><section class="folioIndex"><div class="idxHead"><h2>阅读方案</h2>'+btn('studyOpen',0,'AI 应用 '+ic('right'))+'</div><div class="featureGrid">'+features.map(([k,t,d,a,i])=>btn(a,i,'<div class="featureImg">'+pic(k)+'</div><div class="featureCap"><div><h3>'+t+'</h3><p>'+d+'</p></div>'+ic('right')+'</div>','feature feature-'+k)).join('')+'</div></section></div>'
+ plateView()
+}
+function compass(){return '<div class="compass"><svg viewBox="0 0 56 56"><path d="M28 16L21 43 28 37 35 43Z"/><path fill="currentColor" d="M28 16L21 43 28 37Z"/><text x="28" y="12" font-size="10" fill="currentColor" stroke="none" text-anchor="middle">N</text></svg></div>'}
+function model(){
+ let side='<h2>三维模型</h2><p class="sub">选择投影视角，点击模型查看单件属性。</p><div class="modelviews">'+Object.keys(presets).map(k=>btn('preset',k,pic(k)+titles[k],'sideitem '+(k===activeKey?'on':''))).join('')+'</div><h3>显示方式</h3><div class="toggle">'+btn('style','mono','素模','chip')+btn('style','explode','分层展开','chip')+'</div><p class="note" style="margin-top:18px">按住 Shift 拖动平移。分层展开可分开查看基座、内装、墙体、网架与屋面。</p>'
+ app.innerHTML='<div class="workspace"><aside class="side">'+side+'</aside>'+viewer(activeKey,compass()+'<div class="caption"><strong>'+titles[activeKey]+'</strong></div>')+'</div>';mount($('.stage'),orientation(activeKey))
+}
+function stagePage(){
+ app.innerHTML='<div class="workspace step"><aside class="side"><h2>构建系统工序</h2><p class="sub">按构造依赖编排的建议装配顺序</p><div class="row">'+icon('move','prev','上一步',-1)+btn('play','','','primary')+icon('move','next','下一步',1)+'</div><div class="bar"><i></i></div><div class="scroll">'+steps.map(([n],i)=>btn('step',i,'<em>'+String(i+1).padStart(2,0)+'</em>'+n+'<small>'+fmt(counts[i])+' 件</small>','sideitem')).join('')+'</div><div class="toggle">'+btn('only',0,'累计搭建','chip')+btn('only',1,'仅看本步','chip')+'</div></aside>'+viewer('','<div class="caption"></div><div class="foot"></div>')+'</div>'
+ mount($('.stage'),stageOpt());updateStage()
+}
+function stageOpt(){return {az:step>=11&&step<=13?180:-24,el:step>=11&&step<=13?59:29,stage:step,only,cut:!only&&step>=11&&step<=13}}
+function updateStage(){
+ const buttons=document.querySelectorAll('.step .sideitem')
+ buttons.forEach((b,i)=>b.classList.toggle('on',i===step));buttons[step].scrollIntoView({block:'nearest'})
+ $('.step .bar i').style.width=(step+1)*100/steps.length+'%'
+ $('.step .caption').innerHTML='<strong><span class="badge">'+String(step+1).padStart(2,'0')+' / 16</span>'+steps[step][0]+'</strong><p>'+steps[step][1]+'</p>'
+ $('.step .foot').innerHTML='<span class="legend">'+(only?'本步原色':'<i class="swatch"></i>本步新增')+' '+fmt(counts[step])+' 件'+(stageOpt().cut?' · 屋盖已隐去':'')+'</span>'+btn('stepList',step,'本步清单 '+ic('right'),'textbtn')
+ $('.step [data-action="play"]').innerHTML=timer?ic('pause')+'暂停演示':ic('play')+'自动播放'
+ document.querySelectorAll('[data-action=move]').forEach(b=>b.disabled=step+Number(b.dataset.v)<0||step+Number(b.dataset.v)>=16)
+ document.querySelectorAll('[data-action=only]').forEach(b=>b.classList.toggle('on',+b.dataset.v===Number(only)))
+ const s=state.get(+$('.stage').dataset.id);s.init=stageOpt();s.opt={...s.init};s.draw();$('.selection')?.remove()
+}
+function stop(){clearInterval(timer);timer=null}
+function togglePlay(){if(timer)stop();else{if(step===15)step=0;timer=setInterval(()=>{if(step<15)step++;if(step===15)stop();updateStage()},3300)}updateStage()}
+
+const volsrc=['模型属性','几何估算','待核（含开放面）']
+function density(l){return densities[l]??info[l][2]}
+function volume(i){return i[4]==null?'体积待核':fmt(i[4],9)+' m³'}
+function weight(i){return i[4]==null?null:i[4]*density(i[0])}
+function sectionTitle(t,p){return '<div><h2>'+t+'</h2><p class="sub">'+p+'</p></div>'}
+function inventory(){
+ app.innerHTML='<section class="page tablePage"><div class="pagehead">'+sectionTitle('构件清单','5,025 件实例 · '+groups.length+' 个类别 · 按类别汇总或逐件追溯')+'<div class="row">'+btn('mode',1,'类别汇总','chip '+(groupMode?'on':''))+btn('mode',0,'逐件明细','chip '+(!groupMode?'on':''))+btn('csv','','导出 CSV '+ic('download'),'chip')+'</div></div><div class="filters"><input id="find" placeholder="搜索构件、编码或材料" aria-label="搜索清单" value="'+esc(q)+'"><select aria-label="按工序筛选" id="sf"><option value="-1">全部工序</option>'+steps.map(([n],i)=>'<option value="'+i+'">'+(i+1)+' · '+n+'</option>').join('')+'</select><select aria-label="按类别筛选" id="lf"><option value="0">全部类别</option>'+groups.map(l=>'<option value="'+l+'">'+esc(info[l][0])+'</option>').join('')+'</select>'+btn('clear','','清除筛选','textbtn')+'<span class="sub" id="totals"></span></div><div class="tablebox"></div><div class="split note"><span>体积优先采用模型属性。估重按类别假定密度计算，缺失项未计入小计。</span>'+btn('about','','数据口径与来源','textbtn')+'</div></section>'
+ $('#sf').value=filter;$('#lf').value=layerFilter;$('#find').oninput=e=>{q=e.target.value;refresh()};$('#sf').onchange=e=>{filter=+e.target.value;layerFilter=0;$('#lf').value=0;refresh()};$('#lf').onchange=e=>{layerFilter=+e.target.value;refresh()};refresh()
+}
+function matched(){
+ const needle=q.trim().toLowerCase()
+ return items.map((a,i)=>i).filter(i=>{const it=items[i],l=it[0];return (!layerFilter||l===layerFilter)&&(filter===-1||info[l][1]===filter)&&(!needle||[info[l][0],it[1],it[2],it[3],it[6],it[7],it[10]].join(' ').toLowerCase().includes(needle))})
+}
+function refresh(reset=true){
+ if(reset)limit=100
+ const idx=matched(),g=new Map();let kg=0,unknown=0
+ for(const i of idx){const l=items[i][0];if(!g.has(l))g.set(l,[]);g.get(l).push(i);const m=weight(items[i]);if(m==null)unknown++;else kg+=m}
+ $('#totals').textContent=fmt(idx.length)+' 件 · 已知体积项估重 '+fmt(kg/1000,3)+' t'+(unknown?' · '+unknown+' 件待核':'')
+ const heads=groupMode?['构件类别','工序','数量','尺寸 / mm','体积合计 / m³','估重合计 / kg','']:['构件名称与编码','工序','尺寸 / mm','体积 / m³','估重 / kg','体积来源','']
+ let body=''
+ if(groupMode){
+  for(const [l,ids] of [...g].sort((a,b)=>info[a[0]][1]-info[b[0]][1])){
+   const sizes=new Set(ids.map(i=>items[i][3])),all=ids.map(i=>items[i][4]).filter(x=>x!=null),vol=all.reduce((s,v)=>s+v,0),suffix=all.length<ids.length?' *':''
+   body+='<tr data-action="group" data-v="'+l+'"><td>'+esc(info[l][0])+'</td><td>'+steps[info[l][1]][0]+'</td><td>'+fmt(ids.length)+'</td><td>'+(sizes.size===1?[...sizes][0]:sizes.size+' 种规格')+'</td><td class="num">'+(all.length?fmt(vol,6)+suffix:'待核')+'</td><td class="num">'+(all.length?fmt(vol*density(l),2)+suffix:'待核')+'</td><td>'+btn('group',l,'查看明细','textbtn')+'</td></tr>'
+  }
+ }else{
+  for(const i of idx.slice(0,limit)){
+   const it=items[i],l=it[0]
+   body+='<tr data-action="detail" data-v="'+i+'"><td>'+esc(info[l][0])+'<div class="sub">'+esc(it[2]||it[7].slice(0,12))+'</div></td><td>'+steps[info[l][1]][0]+'</td><td>'+it[3]+'</td><td class="num">'+fmt(it[4],9)+'</td><td class="num">'+fmt(weight(it),3)+'</td><td>'+volsrc[it[5]]+'</td><td>'+btn('detail',i,'查看模型','textbtn')+'</td></tr>'
+  }
+ }
+ let box=$('.tablebox'),y=box.scrollTop
+ box.innerHTML=idx.length?'<table><thead><tr>'+heads.map((n,i)=>'<th class="'+((groupMode?[4,5]:[3,4]).includes(i)?'num':'')+'">'+n+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table>'+(!groupMode&&idx.length>limit?'<div class="empty">'+btn('more','','加载更多 · '+limit+' / '+idx.length,'chip')+'</div>':''):'<div class="empty">没有匹配的构件，试试清除筛选。</div>'
+ box.scrollTop=reset?0:y
+}
+function csv(){
+ const ids=page===3?matched():items.map((_,i)=>i)
+ const rows=[['构件类别','构件名称','构件编码','Rhino UUID','建议工序','尺寸 mm','尺寸口径','数量','体积 m³','体积来源','材料原值','假定密度 kg/m³','估重 kg','插入点 mm','来源构件','图层路径']]
+ for(let i of ids){
+  const a=items[i],l=a[0]
+  rows.push([info[l][0],a[1],a[2],a[7],steps[info[l][1]][0],a[3],a[9]?'局部包围盒':'构件名称',1,a[4],volsrc[a[5]],a[6],density(l),weight(a)?.toFixed(4),a[8].join(', '),a[10],info[l][3]])
+ }
+ const url=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(x=>'"'+String(x??'').replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}))
+ const a=document.createElement('a');a.href=url;a.download='佳琼镇医疗服务站_构件明细_'+ids.length+'件.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+}
+function openModal(title,content,extra='',cls=''){
+ if(timer){stop();if(page===2)updateStage()}
+ modal.className=cls;modal.innerHTML='<div class="modalhead"><h2>'+esc(title)+'</h2><div class="row">'+extra+icon('close','close','关闭')+'</div></div><div class="modalbody">'+content+'</div>';if(!modal.open)modal.showModal()
+}
+modal.onclose=()=>{modal.innerHTML='';clean()}
+function detail(i){
+ const it=items[i],l=it[0]
+ let pairs=[['构件编码',it[2]||'未录入'],['名称',it[1]],['建议工序',steps[info[l][1]][0]],['尺寸 / mm',it[3]],['尺寸来源',it[9]?'图块局部包围盒':'模型名称标注'],['体积',volume(it)],['体积来源',volsrc[it[5]]],['材料',it[6]||'未录入'],['同类数量',byLayer[l].length+' 件'],['插入点 / mm',it[8].join(', ')],['UUID',it[7]]]
+ openModal(info[l][0],'<div class="detail">'+viewer()+'<div>'+pairs.map(([a,b])=>'<div class="kv"><span>'+a+'</span><span>'+esc(b)+'</span></div>').join('')+'<div class="kv"><label for="density">假定密度 kg/m³</label><input type="number" min="0.1" max="50000" id="density" value="'+density(l)+'"></div><div class="kv">单件估重<b id="mass">'+(weight(it)==null?'待核':fmt(weight(it),4)+' kg')+'</b></div><div class="note">密度为演示假设，修改后应用于本次浏览中的同类构件。'+btn('rhoReset',l,'恢复默认','textbtn')+'</div></div></div>')
+ mount($('#modal .stage'),{id:i,az:148,el:27},false)
+ $('#density').oninput=e=>{let v=+e.target.value;if(v<.1||v>50000){$('#mass').textContent='请填写有效密度';return}
+ densities[l]=v;$('#mass').textContent=weight(it)==null?'待核':fmt(weight(it),4)+' kg';if(page===3)refresh(false)}
+}
+const zonesData=[
+ ['候诊与健康教育','#dca64a','共享厅连接两侧门斗，挂号采用高低双台面。候诊长椅沿边布置，中央拼花区域可供集体宣教。',[109,110,123,124,128,129],'574,464 1626,464 1930,766 270,766',50,43],
+ ['全科诊室','#47877e','全科诊桌与诊察床布置在西侧，移动屏风可按问诊需要调整。',[117,118,119],'270,766 835,766 835,965 692,965 530,833 210,833',27,55],
+ ['药房','#638b9f','工作台与药柜相邻，面向诊疗通道设置取药位置。',[114,115],'835,766 983,766 983,976 835,976',41,59],
+ ['治疗区','#be6949','东侧设置治疗床与器械柜，靠近挂号与共享通道。',[79,116,113],'1395,766 1930,766 1990,833 1670,833 1508,976 1395,976',73,55],
+ ['观察与输液','#669879','三把输液椅和一张观察床位于南端，隔断柜及屏风界定休息区。',[81,120,121],'765,1079 1435,1079 1100,1384',50,78],
+ ['休息与后勤','#8c80a2','北侧休息角布置两把双菱纹扶手椅和一张彩绘茶几，附近设洗手盆与后勤储物柜。',[134,135,93,122,89],'1100,140 762,471 1438,471',50,23]
+]
+const zoneShots=[['i17','i0','i1','i2','i5','i18','i19'],['i6','i7'],['i8','i9'],['i10','i11','i4'],['i12','i13','i3'],['i16','i14','i15']]
+let shot=0
+icons.camera='M3 6h4l2-3h6l2 3h4a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z M16 13a4 4 0 1 1-8 0 4 4 0 0 1 8 0'
+function zones(){
+ const list=zonesData.map(([n,c],i)=>btn('zone',i,'<i class="dot" style="background:'+c+'"></i>'+n,'zoneChoice')).join('')
+ const overlay=zonesData.map((v,i)=>'<polygon data-action="zone" data-v="'+i+'" points="'+v[4]+'" fill="'+v[1]+'" stroke="'+v[1]+'"/>').join('')
+ const tags=zonesData.map((v,i)=>'<button class="ztag" style="left:'+v[5]+'%;top:'+v[6]+'%" data-action="zone" data-v="'+i+'" aria-label="查看'+v[0]+'人视图">'+ic('camera')+v[0]+'</button>').join('')
+ app.innerHTML='<section class="zoneDesk"><div class="zoneMap"><div class="zoneHeading">'+sectionTitle('功能分区','点击平面上的分区，切换室内人视图。')+compass()+'</div><div class="zoneDrawing"><div class="planwrap">'+pic('plan')+'<svg class="overlay" viewBox="0 0 2200 1500">'+overlay+'</svg>'+tags+'</div></div><div class="zoneChoices">'+list+'</div><p class="note">色块表示大致范围，中央留白为共享通道。</p></div><aside class="zoneReader" aria-label="室内人视图"><div class="zoneTop"><span>'+ic('camera')+'室内人视图</span><small>模型渲染 · 视高 1.60 m</small></div><div class="split"><h2 id="zoneName"></h2><div class="row">'+icon('zoneTurn','prev','上一个视角',-1)+'<small id="zoneCount"></small>'+icon('zoneTurn','next','下一个视角',1)+'</div></div>'+btn('zoneZoom','','<span id="zonePic"></span><span class="zoneExpand">'+ic('full')+'放大</span>','zoneHero','放大当前室内人视图')+'<div id="shotName" aria-live="polite"></div><div id="zoneStrip"></div><p id="zoneText"></p><div id="zoneLinks" class="toggle"></div></aside></section>'
+ setZone(zone,shot)
+}
+function setZone(i,j=0){
+ zone=i
+ const a=zonesData[i]
+ document.querySelectorAll('.zoneDesk [data-action=zone]').forEach(b=>{
+   const on=Number(b.dataset.v)===zone
+   b.classList.toggle('on',on)
+   if(b.tagName==='BUTTON')b.setAttribute('aria-pressed',String(on))
+ })
+ $('#zoneName').textContent=a[0]
+ $('#zoneText').textContent=a[2]
+ $('#zoneLinks').innerHTML=a[3].map(l=>btn('zoneLayer',l,esc(info[l][0])+' × '+byLayer[l].length,'chip')).join('')
+ $('#zoneStrip').innerHTML=zoneShots[i].map((k,t)=>btn('zoneShot',t,pic(k),'miniShot',titles[k])).join('')
+ $('.zoneReader').scrollTop=0
+ setShot(j)
+}
+function setShot(j){
+ const shots=zoneShots[zone]
+ shot=(j+shots.length)%shots.length
+ const k=shots[shot]
+ $('#zonePic').innerHTML=pic(k)
+ $('#shotName').textContent=titles[k]
+ $('#zoneCount').textContent='0'+(shot+1)+' / 0'+shots.length
+ document.querySelectorAll('.miniShot').forEach((b,i)=>{b.classList.toggle('on',i===shot);b.setAttribute('aria-pressed',String(i===shot))})
+ if(modal.open&&modal.classList.contains('zoneDialog'))zoomShot()
+}
+function zoomShot(){
+ galleryKey=zoneShots[zone][shot]
+ const name=zonesData[zone][0]+' · '+titles[galleryKey]
+ if(modal.open){
+   $('.zoneDialog h2').textContent=name
+   $('.zoneDialog .modalbody').innerHTML=pic(galleryKey)
+ }else openModal(name,pic(galleryKey),icon('zoneTurn','prev','上一个视角',-1)+icon('zoneTurn','next','下一个视角',1)+icon('saveImg','download','保存图片'),'imageDialog zoneDialog')
+}
+
+const galleryPanels=[['main','alt','steel','cut','top','plan'],['siteplan','floorplan','plan','top','north','south','east','west'],zoneShots.flat(),['atmosphere']]
+function gallery(){
+ const panels=galleryPanels
+ app.innerHTML='<section class="page galleryPage"><div class="pagehead">'+sectionTitle('图纸与影像','场地投影、建筑图纸及室内人视。氛围图展示设想中的使用场景。')+'<div class="toggle">'+['方案轴测','平面与立面','室内人视','氛围表现'].map((n,i)=>btn('tab',i,n,'chip '+(galleryTab===i?'on':''))).join('')+'</div></div><div class="gallery">'+panels[galleryTab].map(k=>btn('image',k,'<div>'+pic(k)+'</div><b>'+titles[k]+' '+ic('up')+'</b>','tile')).join('')+'</div></section>'
+}
+let dragPlan=null
+modal.addEventListener('pointerdown',e=>{const p=e.target.closest('.readFrame.magnified');if(!p||e.pointerType!=='mouse'||e.button!==0)return;dragPlan=[p,e.clientX,e.clientY,p.scrollLeft,p.scrollTop];p.setPointerCapture(e.pointerId);e.preventDefault()})
+modal.addEventListener('pointermove',e=>{if(!dragPlan)return;const [p,x,y,l,t]=dragPlan;p.scrollTo(l+x-e.clientX,t+y-e.clientY)})
+modal.addEventListener('lostpointercapture',()=>dragPlan=null)
+function visibleImages(k){
+ if(page===5)return galleryPanels[galleryTab]
+ if(page===0)return heroPlates.map(row=>row[0])
+ if(page===6)return ['siteplan','arrival24','array24','floorplan']
+ if(page===8)return [['i17','atmosphere'],['array24','arrival24','siteplan'],[k]][studyId]
+ if(page===7&&['latrine','latrinecut'].includes(k))return ['latrine','latrinecut']
+ return [k]
+}
+function turnImage(direction){
+ const sequence=visibleImages(galleryKey),index=sequence.indexOf(galleryKey)
+ showImage(sequence[(index+direction+sequence.length)%sequence.length])
+}
+function showImage(k){galleryKey=k;openModal(titles[k],'<div class="readFrame">'+pic(k)+'</div>',btn('magnify',0,'放大 2×','readZoom')+(visibleImages(k).length>1?icon('flip','prev','上一张',-1)+icon('flip','next','下一张',1):'')+icon('saveImg','download','保存图片'),'imageDialog')}
+function about(){
+ openModal('模型与数据说明','<h3>佳琼镇乡村医疗服务站</h3><p>西藏自治区那曲市班戈县佳琼镇。数据来自 12.17六个室内命名视图.3dm；新版总平面按 12.24_场地优化.3dm 投影绘制，旱厕详图沿用场地12.17.3dm，模型单位为毫米。下列构件计量范围为卫生站单体。页面按顶层图块实例计数，共 5,025 件，其中 4,966 件带构件编码，另有 59 件通过 UUID 追溯。</p><h3>构造与空间</h3><p>收分土墙围合共享厅，环梁与支座承托三角钢网架。折坡屋面以三角光伏组件覆盖，高低跨之间设置玻璃采光带。双菱折线从平台栏杆延续至移动屏风及彩绘木作。</p><h3>装配顺序</h3><p>模型的所属装配工序待数据库导入，装配序号及时间待补录。16 个阶段按构造依赖编排，显示模型已有的实体。开挖、临时支撑、管线与验收等措施仅以文字提示，现场施工需以审核后的专项方案为准。</p><h3>计量方法</h3><p>实例属性优先，通用属性取自图块定义。尺寸优先读取名称标注，其余采用图块局部包围盒。4,751 件体积取自模型，233 件按闭合网格的有向体积取绝对值后合计，未扣除子件之间重叠。41 件包含开放几何，体积和重量待核。</p><p>模型未提供有效重量或密度。估重 = 体积 × 假定密度。钢网架默认 7,850、土墙 1,850、基座 2,300、木作 650 kg/m³。混合构件使用等效假设，点击逐件明细可以调整。估重只用于方案比较，运输与吊装需复核实际材料和重量。</p>')
+}
+const drawingKeys=['siteplan','floorplan']
+let siteDetail=0
+let drawingIndex=0,systemIndex=0,toiletCut=false
+const systemNames=['独立旱厕','光伏系统','水的自保障']
+function drawingPage(){
+ const key=drawingIndex?drawingKeys[1]:['siteplan','arrival24','array24'][siteDetail]
+ const plan=drawingIndex===1
+ app.innerHTML='<section class="atlasPage page"><div class="atlasHead">'+sectionTitle('建筑图纸',plan?'首层平面与室内功能':'佳琼镇医疗服务站 · 12.24 场地方案')+'<div class="tabbar">'+drawingKeys.map((k,i)=>btn('drawing',i,titles[k],i===drawingIndex?'on':'')).join('')+'</div></div><div class="atlasLayout"><div class="sheetBoard">'+btn('image',key,pic(key)+'<span class="enlarge">'+ic('full')+'放大图纸</span>','drawingSheet')+(plan?'':'<div class="siteDetailBar" aria-label="总图查看范围">'+['全场总图','入口与车棚','南侧光伏'].map((name,i)=>btn('siteDetail',i,name,'chip '+(siteDetail===i?'on':''))).join('')+'</div>')+'</div><aside class="sheetNote"><h3>'+(plan?'首层空间':['入口与场地','从村道到门厅','三排地面光伏'][siteDetail])+'</h3><p>'+(plan?'两个门斗通向候诊共享厅。西侧组织问诊和配药，东侧安排治疗，观察与输液位于南端。北侧休息角由两把扶手椅和一张彩绘茶几组成。':['既有村道接入北侧主路。主路转向双旗杆前坪，通往卫生站；西侧支路经过光伏车棚，到达次入口。独立旱厕由前坪东侧步道接入。','沿主路抵达北侧前坪，两根旗杆标记主入口。骑行者可由西侧支路进入车棚，停车后步行至次入口。','地面光伏位于卫生站南侧，54 块组件分三排布置。西侧车棚另设 6 块棚顶组件，兼顾停车遮蔽。'][siteDetail])+'</p><div class="factList">'+(plan?facts([['门框外宽','1.80 m'],['门斗净宽','2.50 m'],['门斗进深','2.00 m']]):facts((siteDetail===0?[['主路 / 西侧支路','4.2 / 2.4 m'],['旱厕步道','1.8 m'],['场地底图','12.24_场地优化.3dm']]:siteDetail===1?[['自行车位','8 个'],['棚顶光伏','6 块'],['入口标志','双旗杆']]:[['地面组件','54 块'],['排数','3 排'],['每排','18 块']])))+'</div>'+btn('nav',plan?4:7,plan?'查看分区人视图':'查看自保障设计','textbtn')+'</aside></div></section>'
+}
+function facts(entries){return entries.map(([key,value])=>'<div class="kv"><span>'+key+'</span><b>'+value+'</b></div>').join('')}
+function route(nodes){return '<ol class="flowline">'+nodes.map(n=>'<li>'+n+'</li>').join('')+'</ol>'}
+function systemPage(){
+ let content
+ if(systemIndex===0){
+  const key=toiletCut?'latrinecut':'latrine'
+  content='<div class="sysLayout"><div class="sysVisual">'+btn('image',key,pic(key)+'<span class="enlarge">'+ic('full')+'放大</span>','drawingSheet')+'<div class="tabbar">'+btn('latrineMode',0,'整体外观',toiletCut?'':'on')+btn('latrineMode',1,'分集与通风',toiletCut?'on':'')+'</div></div><article class="sysCopy"><h2>独立旱厕</h2><p>农具站北侧布置独立厕屋。场地模型将无水洁具、分集箱、双坑和通风立管组合为一个卫生单元，两侧台阶接入共用前廊。</p>'+route(['无水洁具','粪尿分集','分开贮存','定期清运'])+'<h3>通风与维护</h3><p>高位排风支管与立管相连。方案需为清运、检查防渗层和维护风管留出操作位置。</p>'+btn('drawing',0,'在总平面图中定位','textbtn')+'</article></div>'
+ }else if(systemIndex===1){
+  content='<div class="sysLayout"><div class="sysVisual">'+btn('image','top',pic('top')+'<span class="enlarge">'+ic('full')+'放大屋顶平面</span>','drawingSheet')+'</div><article class="sysCopy"><h2>屋面、车棚与地面光伏</h2><p>卫生站的三角形光伏组件顺折坡铺设。独立旱厕的双坡屋顶也布有光伏板，场地模型中可逐件识别。</p><div class="pvFacts"><div><strong>'+byLayer[104].length+'</strong><span>卫生站三角组件 / 件</span></div><div><strong>16</strong><span>旱厕光伏组件 / 件</span></div><div><strong>54</strong><span>南侧地面组件 / 件</span></div><div><strong>6</strong><span>自行车棚组件 / 件</span></div></div><h3>供电方案</h3>'+route(['组件发电','汇流与控制','蓄电与逆变','优先照明负荷'])+'<p class="note">储能和用电优先级为方案建议。装机容量、备用时长需结合组件铭牌和负荷表核定。</p>'+btn('zoneLayer',104,'查看卫生站光伏构件','textbtn')+btn('drawing',0,'查看场地布置','textbtn')+'</article></div>'
+ }else{
+  content='<div class="waterDrawing">'+btn('image','water',pic('water')+'<span class="enlarge">'+ic('full')+'放大流程图</span>','drawingSheet')+'</div><div class="waterCols"><article class="waterCard"><h2>冰川融水补水</h2><p>作为季节性补充水源，建议先核实取水点、可供水期和运输或输送条件。</p>'+route(['取水点','沉沙与预处理','补水储罐','按用途供水'])+'</article><article class="waterCard"><h2>屋面雨水收集</h2><p>沿折坡檐口分区汇水，落水管接入初期弃流和过滤设施，进入独立储罐后供场地清洁等杂用。</p>'+route(['屋面汇流','初期弃流','过滤与储存','杂用水点'])+'</article></div><div class="waterDetail"><h3>高寒季节运行</h3><p>集水管预留排空点，储罐与阀门考虑保温和检修。两路水分别计量，饮用及诊疗用水另行完成水质检测、处理设计与验收。</p><small>此页为供水方案。取水许可条件、水质、枯水期流量、降雨资料及储罐容量均待核定。</small></div>'
+ }
+ app.innerHTML='<section class="page systems"><div class="atlasHead">'+sectionTitle('自保障设计','')+'<div class="tabbar">'+systemNames.map((s,i)=>btn('system',i,s,i===systemIndex?'on':'')).join('')+'</div></div>'+content+'</section>'
+}
+
+let studyId=0,studyRoom=0,studyStage=5,studyRows=3,studyBanks=3,studyCanopy=true
+const studyNames=['室内光影','光伏排布','工序与构件']
+function studyBtn(action,value,label,on){
+ return '<button data-action="'+action+'" data-v="'+value+'" aria-pressed="'+on+'" class="'+(on?'on':'')+'">'+label+'</button>'
+}
+function studyMetrics(data){return '<div class="studyNumbers">'+data.map(([v,t])=>'<div><b>'+fmt(v)+'</b><small>'+t+'</small></div>').join('')+'</div>'}
+function studyGraphic(k){return btn('image',k,pic(k)+'<span class="enlarge">'+ic('full')+'放大</span>','studyFigure','放大'+titles[k])}
+function pvFigure(){
+ let strips=''
+ for(let y=0;y<3;y++)for(let x=0;x<3;x++)for(let a=0;a<6;a++){
+  const active=y<studyRows && x<studyBanks
+  strips+='<rect x="'+(64+208*x+30*a)+'" y="'+(186+y*74)+'" width="27" height="48" rx="1" fill="'+(active?'#31596d':'none')+'" stroke="'+(active?'#254759':'#afbbb3')+'" stroke-dasharray="'+(active?'0':'4 4')+'"/>'
+ }
+ return '<svg class="pvStudy" viewBox="0 0 720 440" role="img" aria-label="南侧地面试排 '+studyRows+' 排，每排 '+studyBanks*6+' 块，车棚 '+(studyCanopy?6:0)+' 块"><rect x="232" y="-10" width="256" height="100" fill="#d2cbbb"/><path d="M244 0V78H476V0" stroke="#fff" fill="none"/><g font-size="19" text-anchor="middle"><text x="360" y="49">卫生站</text><text x="125" y="116">西侧车棚</text><rect x="49" y="22" width="152" height="62" rx="2" fill="#c2cbbb"/>'+Array.from({length:6},(_,i)=>'<rect x="'+(55+i*24)+'" y="31" width="21" height="44" fill="'+(studyCanopy?'#31596d':'#e9ede7')+'"/>').join('')+'<path d="M64 148H656" stroke="#91a09a" stroke-dasharray="6 6"/><text x="360" y="422">南侧地面光伏 · '+studyRows+' 排 × '+(studyBanks*6)+' 块</text></g>'+strips+'</svg>'
+}
+function aiPage(){
+ const old=$('.study'),scroll=old?.scrollTop||0
+ let visual='',copy='',links=''
+ const link=(a,v,t)=>btn(a,v,t+ic('right'))
+ const pick=(action,labels,val)=>'<div class="studyPick">'+labels.map((t,i)=>studyBtn(action,i,t,i===val)).join('')+'</div>'
+ if(studyId===0){
+  const k=['i17','atmosphere'][studyRoom]
+  visual=studyGraphic(k)+'<div class="studyTools">'+pick('roomStudy',['模型人视','AI 氛围'],studyRoom)+'<small>'+titles[k]+'</small></div>'
+  copy='<h3>候诊厅里的光与人</h3><p>从拼花地面向上看，彩木叠顶把视线引向共享厅中央。先看模型人视，辨认高窗和钢网架，再切到 AI 氛围图，观察坐席、人物和光影的关系。</p><p class="studyNote">两张图采用不同视角。氛围图用于讨论空间体验，不能据此判断实际照度或日照时长。</p>'
+  links=link('nav',4,'浏览六个分区')
+ }else if(studyId===1){
+  const ground=studyRows*studyBanks*6,shed=studyCanopy?6:0,total=ground+shed
+  visual=pvFigure()+'<div class="studyTools"><small>排布示意 · 虚线为留空位置，图形不按比例</small>'+btn('image','array24',ic('full')+'原方案局部')+'</div>'
+  copy='<h3>车棚与南侧阵列</h3><p>AI 辅助整理场地模型中的组件。按每组 6 块试排，对比地面与车棚合计数量。</p><div class="studyFields">地面排数'+pick('pvRows',['1','2','3'],studyRows-1)+'</div><div class="studyFields">每排组数'+pick('pvBanks',['1','2','3'],studyBanks-1)+'</div><div class="studyFields">车棚光伏'+pick('pvShed',['不计入','计入'],+studyCanopy)+'</div><div aria-live="polite">'+studyMetrics([[ground,'地面 / 块'],[shed,'车棚 / 块'],[total,'合计 / 块']])+'<p class="studyNote">'+(total===60?'与原方案一致。':'比原方案少 '+(60-total)+' 块。')+'不含卫生站和旱厕屋面。试排仅统计数量，不改动模型或估算发电量。</p></div>'
+  links=btn('pvReset',0,ic('reset')+'恢复原方案')+link('system',1,'查看光伏系统')
+ }else{
+  const [name,desc]=steps[studyStage],gs=groups.filter(g=>info[g][1]===studyStage&&byLayer[g]?.length).sort((a,b)=>byLayer[b].length-byLayer[a].length)
+  const k=['main','cut','cut','steel','steel','steel','steel','alt','alt','top','i18','i5','i17','i6','main','main'][studyStage]
+  visual=studyGraphic(k)+'<div class="studyTools"><small>关联视图 · '+titles[k]+'</small>'+btn('studyBuild',studyStage,'单独查看本步模型 '+ic('box'))+'</div>'
+  copy='<h3>从工序查到构件</h3><p>AI 辅助将模型图层与装配顺序关联。切换工序，按类别查看模型中的单件记录。</p><div class="studyFields"><select id="studySelect" aria-label="选择工序">'+steps.map(([n],i)=>'<option value="'+i+'" '+(studyStage===i?'selected':'')+'>'+String(i+1).padStart(2,'0')+'　'+n+'</option>').join('')+'</select></div><p>'+desc+'</p>'+studyMetrics([[counts[studyStage],'本步新增 / 件'],[gs.length,'构件类别'],[counts.slice(0,studyStage+1).reduce((a,b)=>a+b,0),'累计 / 件']])+'<div class="studyLayers">'+gs.map(g=>btn('zoneLayer',g,'<span>'+esc(info[g][0])+'</span><b>'+fmt(byLayer[g].length)+' 件 '+ic('right')+'</b>')).join('')+'</div>'
+  links=link('stepList',studyStage,'本步全部清单')+link('studyBuild',studyStage,'本步三维模型')
+ }
+ app.innerHTML='<section class="study"><div class="studyHead">'+sectionTitle('AI 应用','从模型出发，对照室内光影、试排光伏、追溯构件。')+'<div class="tabbar" aria-label="AI 应用主题">'+studyNames.map((t,i)=>studyBtn('study',i,t,i===studyId)).join('')+'</div></div><div class="studyBody"><div class="studyView">'+visual+'</div><article class="studyText"><div class="studyTag">0'+(studyId+1)+'　/　'+['室内表达','方案比较','模型数据'][studyId]+'</div>'+copy+'<div class="studyLinks">'+links+'</div></article></div></section>'
+ $('.study').scrollTop=scroll
+ if($('#studySelect'))$('#studySelect').onchange=e=>{studyStage=+e.target.value;aiPage();$('#studySelect').focus({preventScroll:true})}
+}
+const routes=['overview','model','assembly','inventory','zones','gallery','plans','systems','ai']
+const picker=$('#chapterPick')
+picker.innerHTML=navs.map((label,i)=>'<option value="'+i+'">'+label+'</option>').join('')
+picker.onchange=()=>navigate(Number(picker.value))
+function navigate(i,record=true){
+ picker.value=String(i)
+ if(record && location.hash!=='#'+routes[i])location.hash=routes[i]
+
+ stop();page=i;$('#nav').innerHTML=navs.map((n,j)=>btn('nav',j,n,i===j?'active':'')).join('')
+ const menu=$('#nav'), active=menu.querySelector?.('button.active');active?.setAttribute('aria-current','page')
+ if(active && menu.scrollWidth>menu.clientWidth){
+   const buttonRect=active.getBoundingClientRect(),menuRect=menu.getBoundingClientRect()
+   if(buttonRect.right>menuRect.right)menu.scrollLeft+=buttonRect.right-menuRect.right+8
+   else if(buttonRect.left<menuRect.left)menu.scrollLeft+=buttonRect.left-menuRect.left-8
+ }
+ ;[home,model,stagePage,inventory,zones,gallery,drawingPage,systemPage,aiPage][page]();clean();window.scrollTo(0,0)
+}
+$('#tools').innerHTML=icon('about','info','项目与数据说明')+icon('csv','download','导出构件明细')+'<i></i>'+icon('full','full','切换全屏')
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-action]');if(!b)return
+ let v=b.dataset.v,n=Number(v),s=state.get(+b.closest('.stage')?.dataset.id)
+ switch(b.dataset.action){
+  case 'studyOpen':studyId=0;navigate(8);break
+ case 'studyBuild':step=n;only=true;navigate(2);break
+ case 'study':case 'pvRows':case 'pvBanks':case 'pvShed':case 'pvReset':case 'roomStudy':{
+ const a=b.dataset.action
+ if(a==='study')studyId=n
+ if(a==='roomStudy')studyRoom=n
+ if(a==='pvRows')studyRows=n+1
+ if(a==='pvBanks')studyBanks=n+1
+ if(a==='pvShed')studyCanopy=!!n
+ if(a==='pvReset'){studyRows=3;studyBanks=3;studyCanopy=true}
+ aiPage()
+ $('.study [data-action="'+a+'"][data-v="'+v+'"]')?.focus({preventScroll:true});break}
+ case 'plate':plateIndex=n;plateView();$('.plateTabs [aria-pressed=true]').focus({preventScroll:true});break
+ case 'magnify':{
+ const pane=$('.readFrame'),zoom=pane.classList.toggle('magnified');b.textContent=zoom?'适合窗口':'放大 2×';b.setAttribute('aria-pressed',String(zoom))
+ if(zoom){pane.scrollLeft=(pane.scrollWidth-pane.clientWidth)/2;pane.scrollTop=(pane.scrollHeight-pane.clientHeight)/2}else{pane.scrollTo(0,0)}
+ break}
+ case 'siteDetail':siteDetail=n;drawingPage();break
+  case 'drawing':siteDetail=0;drawingIndex=n;navigate(6);break
+  case 'system':systemIndex=n;navigate(7);break
+  case 'latrineMode':toiletCut=!!n;systemPage();break
+  case 'nav':navigate(n);break
+  case 'about':about();break
+  case 'full':if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen().catch(()=>openModal('全屏查看','浏览器未允许全屏，可按 F11。'));break
+  case 'preview':if(drawingKeys.includes(v)){siteDetail=0;drawingIndex=drawingKeys.indexOf(v);navigate(6)}else if(v.startsWith('i'))showImage(v);else{activeKey=v;navigate(1)}break
+  case 'preset':activeKey=v;navigate(1);break
+  case 'style':{let t=state.get(+$('.stage').dataset.id);t.opt[v]=!t.opt[v];b.classList.toggle('on',t.opt[v]);t.draw();break}
+  case 'reset':s.opt={...s.init};s.el.querySelector('.selection')?.remove();document.querySelectorAll('[data-action=style]').forEach(t=>t.classList.remove('on'));s.draw();break
+  case 'unpick':b.closest('.selection').remove();break
+  case 'zoom':s.zoom(n);break
+  case 'close':modal.close();break
+  case 'play':togglePlay();break
+  case 'move':stop();step=Math.min(15,Math.max(0,step+n));updateStage();break
+  case 'step':stop();step=n;updateStage();break
+  case 'only':only=!!n;updateStage();break
+  case 'stepList':q='';filter=n;layerFilter=0;groupMode=true;navigate(3);break
+  case 'zoneLayer':q='';filter=-1;layerFilter=n;groupMode=false;navigate(3);break
+  case 'mode':groupMode=!!n;navigate(3);break
+  case 'group':layerFilter=n;groupMode=false;navigate(3);break
+  case 'clear':q='';filter=-1;layerFilter=0;navigate(3);break
+  case 'detail':detail(n);break
+  case 'rhoReset':$('#density').value=info[n][2];$('#density').dispatchEvent(new Event('input'));break
+  case 'more':limit+=150;refresh(false);break
+  case 'csv':csv();break
+  case 'zone':setZone(n);if(window.innerWidth<=820)$('.zoneReader').scrollIntoView({block:'nearest'});break
+  case 'zoneShot':setShot(n);break
+  case 'zoneTurn':setShot(shot+n);break
+  case 'zoneZoom':zoomShot();break
+  case 'tab':galleryTab=n;gallery();break
+  case 'image':showImage(v);break
+  case 'flip':turnImage(n);break
+  case 'saveImg':{const a=document.createElement('a');a.href=assets[galleryKey];a.download=titles[galleryKey]+(assets[galleryKey].endsWith('.png')?'.png':'.webp');a.click();break}
+ }
+})
+window.addEventListener('resize',contours)
+document.addEventListener('keydown',e=>{
+ if(!['ArrowLeft','ArrowRight'].includes(e.key)||e.altKey||e.ctrlKey||e.metaKey)return
+ const d=e.key==='ArrowLeft'?-1:1
+ if(modal.open&&modal.classList.contains('zoneDialog')||!modal.open&&page===4){e.preventDefault();setShot(shot+d)}
+ else if(modal.open&&modal.classList.contains('imageDialog'))turnImage(d)
+})
+function readRoute(){return Math.max(0,routes.indexOf(location.hash.slice(1)))}
+window.addEventListener('hashchange',()=>{const i=readRoute();if(i!==page){if(modal.open)modal.close();navigate(i,false)}})
+navigate(readRoute(),false)
+</script></body></html>
+
